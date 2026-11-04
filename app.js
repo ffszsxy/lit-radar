@@ -25,6 +25,7 @@ const S = {
   journal: "all",
   windowMonths: 0,        // 0 = 全部
   oaOnly: false,
+  sumOnly: false,
   shown: 120,             // 分页：先渲染 120 条
 };
 
@@ -64,6 +65,7 @@ function passes(p) {
   if (S.clusters.size && !S.clusters.has(p.c)) return false;
   if (S.quartiles.size && !S.quartiles.has(p.q)) return false;
   if (S.oaOnly && !p.oa) return false;
+  if (S.sumOnly && !SUM[p.doi]) return false;
   if (S.journal !== "all" && p.j !== S.journal) return false;
   if (S.windowMonths > 0 && p.d < monthsAgo(S.windowMonths)) return false;
   if (S.q) {
@@ -220,6 +222,15 @@ function renderFilters() {
     })
   );
 
+  /* 仅看已做过 8 部分精读的论文：点了就能读到成品，不用再判断值不值得展开 */
+  rt.appendChild(
+    chip(`仅看精读（${Object.keys(SUM).length}）`, S.sumOnly, () => {
+      S.sumOnly = !S.sumOnly;
+      S.shown = 120;
+      commit();
+    })
+  );
+
   $("reset").onclick = () => {
     S.clusters.clear();
     S.quartiles.clear();
@@ -227,6 +238,7 @@ function renderFilters() {
     S.journal = "all";
     S.windowMonths = 0;
     S.oaOnly = false;
+    S.sumOnly = false;
     S.shown = 120;
     commit();
   };
