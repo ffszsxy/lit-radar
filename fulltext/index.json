@@ -1,72 +1,189 @@
 [
   {
     "slug": "10-1007-s42001-026-00494-z-FinTime-Fuse-a-multimoda",
-    "title": "FinTime-Fuse: a multimodal LLM for aligning news and financial time-series in enhanced forecasting",
-    "journal": "Journal of Computational Social Science",
-    "doi": "10.1007/s42001-026-00494-z",
-    "chars": 65643
+    "title": "FinTime-Fuse: a multimodal LLM for aligning news and financial time-series in enhanced forecasting"
   },
   {
     "slug": "10-1007-s11109-026-10208-w-Distinction-Without-a-Di",
-    "title": "Distinction Without a Difference: American Public Opinion on Immigrants and Refugees",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10208-w",
-    "chars": 84143
+    "title": "Distinction Without a Difference: American Public Opinion on Immigrants and Refugees"
   },
   {
     "slug": "10-1017-s0003055426101865-When-Business-Speaks-Leg",
-    "title": "When Business Speaks, Legislators Listen: Experimental and Qualitative Evidence from Brazil",
-    "journal": "American Political Science Review",
-    "doi": "10.1017/s0003055426101865",
-    "chars": 89023
+    "title": "When Business Speaks, Legislators Listen: Experimental and Qualitative Evidence from Brazil"
   },
   {
     "slug": "10-1017-s1537592726106434-Embodying-Hope-Choreogra",
-    "title": "Embodying Hope: Choreographies of Presence and Reiterative Endurance in Latin American Feminist Protest",
-    "journal": "Perspectives on Politics",
-    "doi": "10.1017/s1537592726106434",
-    "chars": 80367
+    "title": "Embodying Hope: Choreographies of Presence and Reiterative Endurance in Latin American Feminist Protest"
   },
   {
     "slug": "10-1017-s1537592726106331-Rebuilding-Trust-in-High",
-    "title": "Rebuilding Trust in Higher Education: Strategies for Addressing the “Diploma Divide”",
-    "journal": "Perspectives on Politics",
-    "doi": "10.1017/s1537592726106331",
-    "chars": 119923
+    "title": "Rebuilding Trust in Higher Education: Strategies for Addressing the “Diploma Divide”"
   },
   {
     "slug": "10-1017-s1537592726106318-Possessive-Familialism-a",
-    "title": "Possessive Familialism and the Crisis of Democracy in the United States",
-    "journal": "Perspectives on Politics",
-    "doi": "10.1017/s1537592726106318",
-    "chars": 108796
+    "title": "Possessive Familialism and the Crisis of Democracy in the United States"
   },
   {
     "slug": "10-1017-s0003055425101147-PSR-volume-120-issue-4-C",
-    "title": "PSR volume 120 issue 4 Cover and Back matter",
-    "journal": "American Political Science Review",
-    "doi": "10.1017/s0003055425101147",
-    "chars": 13029
+    "title": "PSR volume 120 issue 4 Cover and Back matter"
   },
   {
     "slug": "10-1017-s0003055425101135-PSR-volume-120-issue-4-C",
-    "title": "PSR volume 120 issue 4 Cover and Front matter",
-    "journal": "American Political Science Review",
-    "doi": "10.1017/s0003055425101135",
-    "chars": 26673
+    "title": "PSR volume 120 issue 4 Cover and Front matter"
   },
   {
     "slug": "10-1017-s000305542610207x-Economic-Self-Interest-a",
-    "title": "Economic Self-Interest and Support for Redistribution: New Evidence Using Election Results Data",
-    "journal": "American Political Science Review",
-    "doi": "10.1017/s000305542610207x",
-    "chars": 68015
+    "title": "Economic Self-Interest and Support for Redistribution: New Evidence Using Election Results Data"
   },
   {
     "slug": "10-1017-pan-2026-10063-Generalizing-Causal-Effe",
-    "title": "Generalizing Causal Effects with Noncompliance: Application to Deep Canvassing Experiments",
-    "journal": "Political Analysis",
-    "doi": "10.1017/pan.2026.10063",
-    "chars": 72141
+    "title": "Generalizing Causal Effects with Noncompliance: Application to Deep Canvassing Experiments"
+  },
+  {
+    "slug": "10-1017-s0003055426101907-When-Politics-Enters-the",
+    "title": "When Politics Enters the Waiting Room: Far-Right Electoral Victories Exacerbate Discrimination in Access to Healthcare",
+    "journal": "American Political Science Review",
+    "doi": "10.1017/s0003055426101907",
+    "chars": 105978
+  },
+  {
+    "slug": "10-1007-s11109-026-10221-z-Beliefs-About-Public-Opi",
+    "title": "Beliefs About Public Opinion and the Perceived Legitimacy of Policy Decisions",
+    "journal": "Political Behavior",
+    "doi": "10.1007/s11109-026-10221-z",
+    "chars": 80688
+  },
+  {
+    "slug": "10-1007-s11109-026-10213-z-What-Drives-Voter-Bias-A",
+    "title": "What Drives Voter Bias Against Muslim Politicians? An Experimental Examination",
+    "journal": "Political Behavior",
+    "doi": "10.1007/s11109-026-10213-z",
+    "chars": 74128
+  },
+  {
+    "slug": "10-1017-s0003055426102019-The-Symbolic-Politics-of",
+    "title": "The Symbolic Politics of Housing",
+    "journal": "American Political Science Review",
+    "doi": "10.1017/s0003055426102019",
+    "chars": 107578
+  },
+  {
+    "slug": "10-1007-s11109-026-10218-8-Immigration-and-National",
+    "title": "Immigration and Nationalistic Attitudes: Panel Evidence from Chile",
+    "journal": "Political Behavior",
+    "doi": "10.1007/s11109-026-10218-8",
+    "chars": 80032
+  },
+  {
+    "slug": "10-1007-s11109-026-10210-2-The-Labour-Market-Link-A",
+    "title": "The Labour Market Link: An explanation of Brexit support",
+    "journal": "Political Behavior",
+    "doi": "10.1007/s11109-026-10210-2",
+    "chars": 91166
+  },
+  {
+    "slug": "10-1017-s1049096526103096-Introduction-to-Forecast",
+    "title": "Introduction to Forecasting the 2026 US Midterm Elections Special Issue at PS: Political Science & Politics",
+    "journal": "PS: Political Science & Politics",
+    "doi": "10.1017/s1049096526103096",
+    "chars": 41230
+  },
+  {
+    "slug": "10-1017-s1049096526103060-Forecasting-the-US-Midte",
+    "title": "Forecasting the US Midterm Congressional Elections Without Poll Data",
+    "journal": "PS: Political Science & Politics",
+    "doi": "10.1017/s1049096526103060",
+    "chars": 34277
+  },
+  {
+    "slug": "10-1017-s1537592726106410-Opinionrot-Toward-a-Theo",
+    "title": "Opinionrot: Toward a Theory of Collective Reasoning Decay in the Age of Synthetic Consensus",
+    "journal": "Perspectives on Politics",
+    "doi": "10.1017/s1537592726106410",
+    "chars": 78992
+  },
+  {
+    "slug": "10-1017-s1049096526102923-Citizen-forecasts-and-th",
+    "title": "Citizen forecasts and the 2026 us congressional midterm elections: Do americans still expect the iron law to hold?",
+    "journal": "PS: Political Science & Politics",
+    "doi": "10.1017/s1049096526102923",
+    "chars": 32074
+  },
+  {
+    "slug": "10-1017-psrm-2026-10137-Private-sector-support-f",
+    "title": "Private-sector support for programmatic candidates: evidence from a Senegalese election",
+    "journal": "Political Science Research and Methods",
+    "doi": "10.1017/psrm.2026.10137",
+    "chars": 36279
+  },
+  {
+    "slug": "10-5964-jspp-17719-The-tyranny-of-the-ideal",
+    "title": "The tyranny of the ideal self: Neoliberal subjectivation, emotional distress, and forms of resistance in young women",
+    "journal": "Journal of Social and Political Psychology",
+    "doi": "10.5964/jspp.17719",
+    "chars": 89832
+  },
+  {
+    "slug": "10-1007-s11109-026-10202-2-Do-Appeals-to-the-Diaspo",
+    "title": "Do Appeals to the Diaspora Affect their Attachment to the Homeland? Findings from Jewish-Americans before and during the Israel-Hamas War",
+    "journal": "Political Behavior",
+    "doi": "10.1007/s11109-026-10202-2",
+    "chars": 102534
+  },
+  {
+    "slug": "10-1017-s1049096526102509-The-Role-of-Identity-Rel",
+    "title": "The Role of Identity-Related Issues in Partisan Shifts Among White Americans, 2016–2020",
+    "journal": "PS: Political Science & Politics",
+    "doi": "10.1017/s1049096526102509",
+    "chars": 37591
+  },
+  {
+    "slug": "10-1007-s11109-026-10217-9-Daughters-and-Political-",
+    "title": "Daughters and Political Preferences of Politicians: A Preregistered Prospective Study on Swedish Politicians",
+    "journal": "Political Behavior",
+    "doi": "10.1007/s11109-026-10217-9",
+    "chars": 71718
+  },
+  {
+    "slug": "10-1007-s11109-026-10194-z-Misperceptions-of-Male-B",
+    "title": "Misperceptions of Male Bias Against Female Candidates: An Obstacle to Women’s Political Representation?",
+    "journal": "Political Behavior",
+    "doi": "10.1007/s11109-026-10194-z",
+    "chars": 84024
+  },
+  {
+    "slug": "10-1007-s11109-026-10207-x-Voice-After-Exit-the-Pri",
+    "title": "Voice After Exit: the Prioritization of Homeland-Facing Foreign Policy Among the Hong Kong Diaspora",
+    "journal": "Political Behavior",
+    "doi": "10.1007/s11109-026-10207-x",
+    "chars": 112376
+  },
+  {
+    "slug": "10-1007-s11109-026-10216-w-Relational-Clientelism-I",
+    "title": "Relational Clientelism, Information Processing, and Accountability",
+    "journal": "Political Behavior",
+    "doi": "10.1007/s11109-026-10216-w",
+    "chars": 86138
+  },
+  {
+    "slug": "10-1017-s1049096526103072-A-District-Level-Forecas",
+    "title": "A District-Level Forecast of the 2026 U.S. House of Representatives Midterm Elections",
+    "journal": "PS: Political Science & Politics",
+    "doi": "10.1017/s1049096526103072",
+    "chars": 57991
+  },
+  {
+    "slug": "10-1017-s1049096526103084-Polling-Without-People-C",
+    "title": "Polling Without People: Can Silicon Samples of CASM-Inspired LLM Personae Mimic Human Respondents in Pre-Election Polling?",
+    "journal": "PS: Political Science & Politics",
+    "doi": "10.1017/s1049096526103084",
+    "chars": 50242
+  },
+  {
+    "slug": "10-1017-s1049096526103047-Updating-the-Fundamental",
+    "title": "Updating the Fundamentals: Forecasting the 2026 Midterm Election Post-Gallup",
+    "journal": "PS: Political Science & Politics",
+    "doi": "10.1017/s1049096526103047",
+    "chars": 33764
   }
 ]
