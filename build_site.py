@@ -148,6 +148,11 @@ def main():
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(html)
 
+    # 同步一份 index.html：GitHub Pages 的根路径只认 index.html，
+    # 这样 https://<用户名>.github.io/lit-radar/ 就能直接打开，不用拼中文文件名
+    import shutil
+    shutil.copyfile(OUT, os.path.join(os.path.dirname(OUT) or ".", "index.html"))
+
     size = os.path.getsize(OUT) / 1024 / 1024
     print(f"已生成 {OUT}　({size:.2f} MB)")
     print(f"论文 {len(slim)} 篇 | Q1+Q2 {q12} 篇 | 开放获取 {oa} 篇 | 期刊 {jn} 本")
