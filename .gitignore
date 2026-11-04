@@ -6,8 +6,7 @@ fulltext/*.txt
 inbox/*
 
 # 自检截图与临时产物
-_shots/
-_shots_drawer/
+_shots*/
 _backup/
 
 # 分区覆盖表按需本地使用，含机构订阅信息，不入库
