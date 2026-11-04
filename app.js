@@ -261,7 +261,9 @@ function cardHTML(p, idx) {
         ${
           hasSum
             ? `<button class="act primary" data-sum="${esc(p.doi)}">8 部分精读</button>`
-            : `<button class="act" data-nosum="${esc(p.doi)}">精读（需全文）</button>`
+            : p.oau
+            ? `<a class="act" href="${esc(p.oau)}" target="_blank" rel="noopener">开放获取全文</a>`
+            : `<button class="act" data-nosum="${esc(p.doi)}">摘要与获取途径</button>`
         }
         <a class="act" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI 原文</a>
         <button class="act" data-lib="https://doi.org/${esc(p.doi)}">南大图书馆下载</button>
@@ -358,21 +360,26 @@ function showDrawer() {
   document.body.style.overflow = "hidden";
 }
 
-/* 没有全文的论文：也打开抽屉，明说为什么没有、以及怎么补上，
-   比一条 4 秒就消失的 toast 更容易被看懂 */
+/* 没有精读的论文：不弹转瞬即逝的提示，直接开抽屉给完整摘要 + 三条取文途径 */
 function openNoFullText(doi) {
   const p = P.find((x) => x.doi === doi) || {};
-  $("dw-kicker").textContent = "这篇还没有精读";
+  $("dw-kicker").textContent = "尚未精读 · 摘要与原文";
   $("dw-title").textContent = p.t || "";
   $("dw-sub").textContent = [p.j, p.d, doi].filter(Boolean).join("　·　");
-  $("dw-body").innerHTML = `<div class="drawer-empty">
-    <b>为什么没有：</b>8 部分精读的第 3、5、7、8 部分（理论综述、研究设计、结论讨论、重要参考文献）只能从全文里读出来，摘要里没有。这篇落在付费墙内，本工具不去批量下载出版社 PDF——一旦触发反爬，被封的是整个校园出口 IP。<br><br>
-    <b>怎么补上：</b><br>
-    1. 点卡片上的「南大图书馆下载」，校外访问时选 <b>Institutional login / 机构登录</b>，用统一身份认证登录；<br>
-    2. 把下载到的 PDF 放进项目的 <b>inbox/</b> 目录；<br>
-    3. 运行 <b>python3 deep_read.py --inbox</b>，然后说一句「精读新论文」。<br><br>
-    <b>现在站内有 ${Object.keys(SUM).length} 篇</b>可以直接读的全文精读，点带绿色边框的「8 部分精读」即可。
-  </div>`;
+  const abs = p.ab
+    ? esc(p.ab)
+    : '<span style="color:var(--muted)">该库未提供摘要</span>';
+  $("dw-body").innerHTML = `
+    <div class="dw-abs">${abs}</div>
+    <div class="dw-links">
+      ${p.oau ? `<a class="act" href="${esc(p.oau)}" target="_blank" rel="noopener">开放获取全文</a>` : ""}
+      <a class="act" href="https://doi.org/${esc(doi)}" target="_blank" rel="noopener">DOI 原文页</a>
+      <a class="act" href="https://doi.org/${esc(doi)}" target="_blank" rel="noopener">南大图书馆（走 CARSI）</a>
+    </div>
+    <div class="drawer-empty" style="padding-top:22px">
+      这篇还没做 8 部分精读。精读的第 3、5、7、8 部分只能从全文里读出来，摘要里没有，所以每月只挑 30 篇做完整精读，其余都是摘要 + 原文直链。<br><br>
+      站内现有 <b>${Object.keys(SUM).length}</b> 篇完整精读，点带绿色边框的「8 部分精读」即可。
+    </div>`;
   showDrawer();
 }
 
