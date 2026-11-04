@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文献雷达 · 政治传播与计算社会科学 SSCI 论文监测</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F2F1EC'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%232E5B4E' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='5' fill='none' stroke='%232E5B4E' stroke-width='1.6'/%3E%3Cline x1='16' y1='16' x2='25' y2='9' stroke='%232E5B4E' stroke-width='1.6'/%3E%3C/svg%3E">
+<script src="https://fastly.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+<style>
+/* ============================================================
+   设计系统
+   题材：学术文献监测台。参考物是纸本索引卡与仪器读数盘，
+   不是 SaaS 落地页。因此：无圆角、无卡片阴影、无渐变。
+   结构靠细规则线与左侧索引栏建立，层级靠字号与衬线/等宽对比建立。
+   ============================================================ */
+:root{
+  --paper:#F2F1EC;      /* 冷纸白：页面底 */
+  --ink:#14161A;        /* 近墨黑：正文与标题 */
+  --rule:#CFCCC1;       /* 细规则线 */
+  --rule-strong:#A8A49A;
+  --moss:#2E5B4E;       /* 唯一强调色：当前状态、Q1、可操作项 */
+  --muted:#6E6A60;      /* 次级信息 */
+  --wash:#E7E5DE;       /* 浅填充：筛选选中、hover */
+
+  --c-polcomm:#2E5B4E;
+  --c-compol:#3A4A6B;
+  --c-compcomm:#6B5B2E;
+  --c-psy:#6B3A4A;
+  --c-gensci:#4A4A44;
+
+  --serif:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:15px;line-height:1.6;
+  /* 极轻的纸纹：用重复线性渐变造一层噪点感，克制到几乎看不见 */
+  background-image:repeating-linear-gradient(0deg,rgba(20,22,26,.014) 0 1px,transparent 1px 3px);
+}
+
+/* ---------- 窄屏优先：第一行 CSS 就按 375px 写 ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+a{color:inherit;text-decoration:none}
+
+/* ---------- 报头 ---------- */
+.masthead{padding:26px 0 0}
+.mast-row{display:block}
+.brand{
+  font-family:var(--serif);font-size:26px;line-height:1.15;letter-spacing:.01em;
+  display:flex;align-items:baseline;gap:9px;
+}
+.brand .dot{width:7px;height:7px;background:var(--moss);flex:0 0 7px;margin-bottom:3px}
+.brand small{
+  font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--muted);
+  text-transform:uppercase;font-weight:400;
+}
+.deck{
+  font-size:13px;color:var(--muted);margin:9px 0 0;max-width:46ch;line-height:1.65;
+}
+.stamp{
+  font-family:var(--mono);font-size:11px;color:var(--muted);
+  margin-top:14px;display:flex;flex-direction:column;gap:3px;
+  padding-top:10px;border-top:1px solid var(--rule);
+}
+.stamp b{color:var(--ink);font-weight:500}
+.head-rule{height:2px;background:var(--ink);margin-top:16px}
+.head-rule-thin{height:1px;background:var(--rule);margin-top:3px}
+
+/* ---------- 读数条（仪器刻度感，不是营销大数字） ---------- */
+.readouts{
+  display:grid;grid-template-columns:repeat(2,1fr);
+  border-bottom:1px solid var(--rule);margin-top:0;
+}
+.readout{
+  padding:13px 0 12px;border-right:1px solid var(--rule);
+}
+.readout:nth-child(2n){border-right:0;padding-left:14px}
+.readout:nth-child(n+3){border-top:1px solid var(--rule)}
+.readout .k{
+  font-family:var(--mono);font-size:10px;letter-spacing:.09em;color:var(--muted);
+  text-transform:uppercase;
+}
+.readout .v{
+  font-family:var(--mono);font-size:23px;font-weight:500;letter-spacing:-.02em;
+  line-height:1.25;margin-top:2px;
+}
+.readout .v i{font-style:normal;font-size:12px;color:var(--muted);margin-left:4px}
+
+/* ---------- 筛选台 ---------- */
+.console{
+  position:sticky;top:0;z-index:20;background:var(--paper);
+  padding:12px 0 11px;border-bottom:1px solid var(--rule);
+}
+.f-row{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.f-row + .f-row{margin-top:9px}
+.f-label{
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);
+  text-transform:uppercase;margin-right:3px;flex:0 0 auto;
+}
+.chip{
+  font-size:13px;padding:5px 10px;border:1px solid var(--rule);background:transparent;
+  color:var(--ink);cursor:pointer;font-family:var(--sans);line-height:1.3;
+  border-radius:0;transition:background .12s,border-color .12s;
+}
+.chip:hover{background:var(--wash)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip .n{font-family:var(--mono);font-size:11px;color:var(--muted);margin-left:5px}
+.chip[aria-pressed="true"] .n{color:#B9B6AC}
+.chip.ghost{border-color:transparent;color:var(--muted);font-size:12px;padding:5px 4px}
+.chip.ghost:hover{color:var(--ink);background:transparent}
+
+.f-search{
+  flex:1 1 190px;min-width:0;display:flex;align-items:center;
+  border:1px solid var(--rule);background:#fff;padding:0 9px;
+}
+.f-search input{
+  border:0;outline:0;background:transparent;font-family:var(--sans);
+  font-size:16px;line-height:1.4;padding:7px 0;width:100%;color:var(--ink);
+}
+.f-search input::placeholder{color:var(--muted)}
+select{
+  font-family:var(--sans);font-size:13px;padding:6px 8px;border:1px solid var(--rule);
+  background:#fff;color:var(--ink);border-radius:0;max-width:100%;
+}
+.result-line{
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding:11px 0 0;
+}
+.result-count{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.result-count b{color:var(--ink);font-weight:600;font-size:13px}
+.reset{
+  font-size:12px;color:var(--muted);background:0;border:0;cursor:pointer;
+  text-decoration:underline;text-underline-offset:3px;font-family:var(--sans);
+}
+.reset:hover{color:var(--ink)}
+
+/* ---------- 趋势图 ---------- */
+.trend{
+  border-bottom:1px solid var(--rule);padding:4px 0 12px;
+}
+.trend-head{
+  display:flex;justify-content:space-between;align-items:baseline;
+  padding:10px 0 2px;cursor:pointer;
+}
+.trend-title{
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);
+  text-transform:uppercase;
+}
+.trend-note{font-family:var(--mono);font-size:10px;color:var(--muted)}
+#chart{width:100%;height:168px}
+.trend.collapsed #chart{display:none}
+
+/* ---------- 文献流 ---------- */
+.stream{padding-bottom:40px}
+.month-head{
+  display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:baseline;
+  margin:30px 0 0;padding-bottom:7px;border-bottom:1px solid var(--ink);
+}
+.month-head .m-num{
+  font-family:var(--serif);font-size:30px;line-height:1;letter-spacing:-.02em;
+}
+.month-head .m-meta{
+  font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.04em;
+}
+
+/* 索引卡：左侧索引栏 + 右侧内容。竖线是唯一的结构装饰，且编码聚类。 */
+.card{
+  display:grid;grid-template-columns:70px 1fr;gap:10px;
+  padding:17px 0 15px;border-bottom:1px solid var(--rule);
+  border-left:3px solid transparent;padding-left:0;
+  transition:background .12s;
+}
+.card:hover{background:#EAE8E1}
+.card .rail{
+  font-family:var(--mono);font-size:10px;color:var(--muted);line-height:1.5;
+  padding-top:2px;white-space:nowrap;overflow:hidden;
+}
+.card .rail .q{
+  display:inline-block;font-size:10px;padding:1px 4px;margin-bottom:5px;
+  border:1px solid var(--rule-strong);color:var(--ink);
+}
+.card .rail .q.q1{background:var(--moss);color:#F2F1EC;border-color:var(--moss)}
+.card .rail .date{display:block;color:var(--ink);font-size:10px;letter-spacing:-.03em}
+.card .rail .cites{display:block;margin-top:3px}
+
+.card .body{min-width:0}
+.card h2{
+  font-family:var(--serif);font-weight:400;font-size:19px;line-height:1.35;
+  margin:0 0 7px;letter-spacing:-.005em;
+}
+.card h2 .zh-hint{font-family:var(--sans);font-size:12px;color:var(--muted);display:block;margin-top:3px}
+.meta{
+  font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.7;
+  display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;
+}
+.meta .jr{color:var(--ink);font-family:var(--sans);font-size:12px}
+.meta .jq{font-size:10px;padding:0 3px;border:1px solid var(--rule-strong)}
+.abs{
+  margin:9px 0 0;font-size:13.5px;line-height:1.7;color:#33352F;
+  max-width:74ch;
+}
+.abs.clamped{
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.abs .more{
+  font-family:var(--mono);font-size:10px;color:var(--moss);cursor:pointer;
+  text-decoration:underline;text-underline-offset:2px;white-space:nowrap;
+}
+.acts{display:flex;flex-wrap:wrap;gap:0;margin-top:11px;align-items:center}
+.act{
+  font-family:var(--mono);font-size:11px;letter-spacing:.03em;color:var(--ink);
+  background:0;border:1px solid var(--rule);padding:5px 9px;cursor:pointer;
+  margin-right:7px;display:inline-flex;align-items:center;gap:5px;border-radius:0;
+}
+.act:hover{border-color:var(--ink);background:var(--wash)}
+.act.primary{border-color:var(--moss);color:var(--moss)}
+.act.primary:hover{background:var(--moss);color:var(--paper)}
+.act:disabled{opacity:.4;cursor:not-allowed}
+.act svg{width:11px;height:11px}
+.tag-oa{
+  font-family:var(--mono);font-size:10px;color:var(--moss);border:1px solid var(--moss);
+  padding:1px 4px;margin-left:2px;
+}
+
+/* ---------- 精读抽屉 ---------- */
+.drawer{
+  position:fixed;inset:0 0 0 auto;width:min(620px,100%);background:var(--paper);
+  border-left:1px solid var(--ink);z-index:60;transform:translateX(102%);
+  transition:transform .28s cubic-bezier(.2,.7,.3,1);
+  display:flex;flex-direction:column;
+  box-shadow:-18px 0 40px -30px rgba(0,0,0,.4);
+}
+.drawer.open{transform:translateX(0)}
+.drawer-head{
+  padding:18px 20px 13px;border-bottom:1px solid var(--ink);flex:0 0 auto;
+  background:var(--paper);
+}
+.drawer-kicker{
+  font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--moss);
+  text-transform:uppercase;
+}
+.drawer-title{
+  font-family:var(--serif);font-size:17px;line-height:1.4;margin:6px 0 0;font-weight:400;
+}
+.drawer-sub{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:6px}
+.close-x{
+  position:absolute;top:14px;right:14px;width:32px;height:32px;border:0;background:transparent;
+  cursor:pointer;font-size:18px;line-height:1;color:var(--ink);font-family:var(--mono);
+}
+.close-x:hover{color:var(--moss)}
+.drawer-body{overflow-y:auto;padding:0 20px 60px;flex:1 1 auto;-webkit-overflow-scrolling:touch}
+.sec{
+  padding:15px 0 14px;border-bottom:1px solid var(--rule);
+  display:grid;grid-template-columns:30px 1fr;gap:10px;
+}
+.sec .idx{
+  font-family:var(--mono);font-size:10px;color:var(--muted);padding-top:3px;
+}
+.sec h3{
+  font-family:var(--sans);font-size:13px;font-weight:600;margin:0 0 5px;
+  letter-spacing:.01em;
+}
+.sec p{margin:0;font-size:13.5px;line-height:1.75;color:#2B2D28}
+.sec ul{margin:0;padding-left:16px}
+.sec li{font-size:12.5px;line-height:1.75;color:#2B2D28;margin-bottom:4px}
+.sec.refs li{font-family:var(--serif);font-size:12.5px}
+.drawer-empty{padding:34px 0;font-size:13.5px;color:var(--muted);line-height:1.85}
+.drawer-empty b{color:var(--ink);font-weight:600}
+.scrim{
+  position:fixed;inset:0;background:rgba(20,22,26,.28);z-index:50;
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.scrim.on{opacity:1;pointer-events:auto}
+
+/* ---------- 方法说明 ---------- */
+.method{
+  border-top:2px solid var(--ink);padding:22px 0 50px;margin-top:10px;
+}
+.method h4{
+  font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);margin:0 0 10px;
+}
+.method p{font-size:12.5px;line-height:1.8;color:var(--muted);margin:0 0 9px;max-width:78ch}
+.method p b{color:var(--ink);font-weight:600}
+.method .grid2{display:grid;grid-template-columns:1fr;gap:16px}
+
+.empty{
+  padding:60px 0;text-align:center;font-size:14px;color:var(--muted);
+}
+.empty b{display:block;font-family:var(--serif);font-size:19px;color:var(--ink);margin-bottom:7px}
+
+/* ---------- 提示条 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:22px;transform:translate(-50%,14px);
+  background:var(--ink);color:var(--paper);font-size:12.5px;line-height:1.6;
+  padding:11px 15px;max-width:min(440px,88vw);z-index:80;opacity:0;
+  pointer-events:none;transition:opacity .2s,transform .2s;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.toast b{color:#CFE0D8}
+
+/* ---------- 平板 / 桌面 ---------- */
+@media (min-width:768px){
+  .wrap{padding:0 34px}
+  .masthead{padding:40px 0 0}
+  .brand{font-size:34px}
+  .brand small{font-size:11px}
+  .deck{font-size:14px;max-width:56ch;margin-top:11px}
+  .stamp{margin-top:16px;padding-top:9px;flex-direction:row;flex-wrap:wrap;gap:4px 22px;font-size:11.5px}
+  .readouts{grid-template-columns:repeat(4,1fr);margin-top:20px}
+  .readout{padding:15px 0;border-right:1px solid var(--rule)}
+  .readout:nth-child(2n){padding-left:0;border-right:1px solid var(--rule)}
+  .readout:nth-child(2){padding-left:18px}
+  .readout:nth-child(3){padding-left:18px}
+  .readout:nth-child(4){padding-left:18px;border-right:0}
+  .readout:nth-child(n+3){border-top:0}
+  .readout .v{font-size:27px}
+  #chart{height:180px}
+  .card{grid-template-columns:78px 1fr;gap:18px;padding:20px 0 18px}
+  .card h2{font-size:22px}
+  .abs{font-size:14px}
+  .method .grid2{grid-template-columns:1fr 1fr;gap:26px}
+  .month-head{grid-template-columns:78px 1fr;gap:18px;margin-top:38px}
+  .month-head .m-num{font-size:38px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="scrim" id="scrim"></div>
+
+<header class="masthead wrap">
+  <div class="brand">
+    <span class="dot"></span>文献雷达
+    <small>Literature Radar</small>
+  </div>
+  <p class="deck">政治传播 · 计算政治学 · 计算传播学 · 政治心理学的英文学术期刊论文监测台。每月自动刷新，开放获取论文附 8 部分精读。</p>
+  <div class="stamp" id="stamp"></div>
+  <div class="head-rule"></div>
+  <div class="head-rule-thin"></div>
+</header>
+
+<div class="wrap">
+  <div class="readouts" id="readouts"></div>
+
+  <section class="console" id="console">
+    <div class="f-row" id="row-cluster"></div>
+    <div class="f-row" id="row-quartile"></div>
+    <div class="f-row" id="row-tools"></div>
+    <div class="result-line">
+      <span class="result-count" id="count"></span>
+      <button class="reset" id="reset">清空筛选</button>
+    </div>
+  </section>
+
+  <section class="trend" id="trend">
+    <div class="trend-head" id="trend-head">
+      <span class="trend-title">月度发表量 · 按聚类</span>
+      <span class="trend-note" id="trend-note"></span>
+    </div>
+    <div id="chart"></div>
+  </section>
+
+  <main class="stream" id="stream"></main>
+
+  <section class="method">
+    <div class="grid2">
+      <div>
+        <h4>数据来源</h4>
+        <p>全部论文元数据来自 <b id="src-name">OpenAlex</b> 开放学术数据库，覆盖 Crossref 与主要出版社登记信息，无需任何账号或密钥。每次更新会重抓指定时间窗内的全部条目，并按 DOI 去重。</p>
+      </div>
+      <div>
+        <h4>分区口径</h4>
+        <p id="method-q"></p>
+      </div>
+      <div>
+        <h4>全文与下载</h4>
+        <p>开放获取（OA）论文的 PDF 由程序自动取得并抽取正文，用于生成精读。<b>付费墙论文一律不做批量抓取</b>——这类自动化下载违反出版社条款，也会触发图书馆对异常流量的封禁。请点“南大图书馆”经 CARSI 统一认证登录后自行保存 PDF，再放入本地 <b>inbox/</b> 目录，运行一次脚本即可进入精读队列。</p>
+      </div>
+      <div>
+        <h4>每月怎么更新</h4>
+        <p>在项目目录运行两条命令：<b>python3 fetch_monthly.py --days 35</b> 抓增量，<b>python3 build_site.py</b> 重建页面并发布。如需我代跑，直接说“更新文献雷达”即可。</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <button class="close-x" id="close-x" aria-label="关闭">&times;</button>
+  <div class="drawer-head">
+    <div class="drawer-kicker" id="dw-kicker">精读</div>
+    <h2 class="drawer-title" id="dw-title"></h2>
+    <div class="drawer-sub" id="dw-sub"></div>
+  </div>
+  <div class="drawer-body" id="dw-body"></div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = __DATA__;
+</script>
+<script>
+/* __SCRIPT__ */
+</script>
+</body>
+</html>

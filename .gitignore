@@ -1,0 +1,18 @@
+# 全文 PDF 与抽取出的正文：受出版社版权约束，不入库。
+# 入库的是「论文元数据（data/papers.json）」与「8 部分精读（summaries.json）」，
+# 两者都是自产内容，可自由分发。
+fulltext/*.pdf
+fulltext/*.txt
+inbox/*
+
+# 自检截图与临时产物
+_shots/
+_shots_drawer/
+_backup/
+
+# 分区覆盖表按需本地使用，含机构订阅信息，不入库
+quartiles_override.csv
+
+__pycache__/
+*.pyc
+.DS_Store

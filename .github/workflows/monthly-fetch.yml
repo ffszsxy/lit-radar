@@ -1,0 +1,41 @@
+name: 文献雷达月度更新
+
+on:
+  schedule:
+    # 每月 1 日 02:17 UTC = 北京时间 10:17
+    - cron: "17 2 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装依赖
+        run: pip install pymupdf
+
+      - name: 抓取增量论文
+        run: python3 fetch_monthly.py --days 35
+
+      - name: 重建页面
+        run: python3 build_site.py
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "本月无新增，跳过提交"
+          else
+            git commit -m "chore: $(date -u +%Y-%m) 月度抓取更新"
+            git push
+          fi

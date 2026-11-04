@@ -1,0 +1,1326 @@
+{
+  "generated_at": "2026-11-04 09:44",
+  "since": "2026-03-29",
+  "total": 2140,
+  "oa_count": 1384,
+  "journal_count": 67,
+  "quartile_method": "默认口径：按期刊近两年平均被引数（2yr_mean_citedness）在其主学科群内部排名换算档位（前25%=Q1），为候选刊内部相对位次，不是 JCR 官方分区。放入 quartiles_override.csv 可用官方分区覆盖。",
+  "source": "OpenAlex (openalex.org)",
+  "per_journal": [
+    {
+      "title": "Political Communication",
+      "quartile": "Q2",
+      "count": 45,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "The International Journal of Press/Politics",
+      "quartile": "Q2",
+      "count": 29,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journal of Information Technology & Politics",
+      "quartile": "Q4",
+      "count": 45,
+      "clusters": [
+        "polcomm",
+        "compol"
+      ]
+    },
+    {
+      "title": "Journalism & Mass Communication Quarterly",
+      "quartile": "Q4",
+      "count": 45,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Mass Communication and Society",
+      "quartile": "Q3",
+      "count": 45,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Media, Culture & Society",
+      "quartile": "Q3",
+      "count": 45,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "European Journal of Communication",
+      "quartile": "Q4",
+      "count": 17,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journalism",
+      "quartile": "Q4",
+      "count": 45,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Digital Journalism",
+      "quartile": "Q1",
+      "count": 45,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Journalism Studies",
+      "quartile": "Q3",
+      "count": 45,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Communication Theory",
+      "quartile": "Q1",
+      "count": 13,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journal of Communication",
+      "quartile": "Q1",
+      "count": 18,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Human Communication Research",
+      "quartile": "Q2",
+      "count": 2,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Communication Research",
+      "quartile": "Q2",
+      "count": 40,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Communication Methods and Measures",
+      "quartile": "Q2",
+      "count": 7,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Science Communication",
+      "quartile": "Q3",
+      "count": 35,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Public Understanding of Science",
+      "quartile": "Q3",
+      "count": 35,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "International Journal of Communication",
+      "quartile": "Q4",
+      "count": 45,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Public Relations Review",
+      "quartile": "Q1",
+      "count": 45,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Political Analysis",
+      "quartile": "Q2",
+      "count": 18,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Political Science Research and Methods",
+      "quartile": "Q4",
+      "count": 33,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Journal of Experimental Political Science",
+      "quartile": "Q4",
+      "count": 13,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Research & Politics",
+      "quartile": "Q3",
+      "count": 19,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Journal of Computational Social Science",
+      "quartile": "Q2",
+      "count": 31,
+      "clusters": [
+        "compol",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Social Science Computer Review",
+      "quartile": "Q2",
+      "count": 39,
+      "clusters": [
+        "compol",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Big Data & Society",
+      "quartile": "Q1",
+      "count": 45,
+      "clusters": [
+        "compol",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Policy & Internet",
+      "quartile": "Q3",
+      "count": 29,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Government Information Quarterly",
+      "quartile": "Q1",
+      "count": 37,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "New Media & Society",
+      "quartile": "Q3",
+      "count": 45,
+      "clusters": [
+        "compcomm",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journal of Computer-Mediated Communication",
+      "quartile": "Q1",
+      "count": 18,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Information, Communication & Society",
+      "quartile": "Q4",
+      "count": 45,
+      "clusters": [
+        "compcomm",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Social Media + Society",
+      "quartile": "Q2",
+      "count": 45,
+      "clusters": [
+        "compcomm",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "The Information Society",
+      "quartile": "Q3",
+      "count": 10,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Internet Research",
+      "quartile": "Q2",
+      "count": 45,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Telematics and Informatics",
+      "quartile": "Q1",
+      "count": 45,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Political Psychology",
+      "quartile": "Q2",
+      "count": 45,
+      "clusters": [
+        "psy",
+        "gensci"
+      ]
+    },
+    {
+      "title": "Journal of Social and Political Psychology",
+      "quartile": "Q4",
+      "count": 17,
+      "clusters": [
+        "psy"
+      ]
+    },
+    {
+      "title": "Political Behavior",
+      "quartile": "Q1",
+      "count": 45,
+      "clusters": [
+        "psy",
+        "gensci"
+      ]
+    },
+    {
+      "title": "Public Opinion Quarterly",
+      "quartile": "Q1",
+      "count": 32,
+      "clusters": [
+        "psy",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "International Journal of Public Opinion Research",
+      "quartile": "Q2",
+      "count": 0,
+      "clusters": [
+        "psy",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journal of Elections, Public Opinion and Parties",
+      "quartile": "Q4",
+      "count": 45,
+      "clusters": [
+        "psy",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Electoral Studies",
+      "quartile": "Q3",
+      "count": 45,
+      "clusters": [
+        "psy",
+        "gensci"
+      ]
+    },
+    {
+      "title": "Political Studies",
+      "quartile": "Q3",
+      "count": 45,
+      "clusters": [
+        "gensci",
+        "psy"
+      ]
+    },
+    {
+      "title": "Political Research Quarterly",
+      "quartile": "Q3",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Journal of Political Ideologies",
+      "quartile": "Q3",
+      "count": 24,
+      "clusters": [
+        "psy"
+      ]
+    },
+    {
+      "title": "American Political Science Review",
+      "quartile": "Q1",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "American Journal of Political Science",
+      "quartile": "Q1",
+      "count": 32,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "The Journal of Politics",
+      "quartile": "Q2",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Comparative Political Studies",
+      "quartile": "Q1",
+      "count": 38,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "British Journal of Political Science",
+      "quartile": "Q2",
+      "count": 0,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Perspectives on Politics",
+      "quartile": "Q4",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Comparative Politics",
+      "quartile": "Q4",
+      "count": 7,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "World Politics",
+      "quartile": "Q2",
+      "count": 16,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "International Organization",
+      "quartile": "Q2",
+      "count": 6,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "International Studies Quarterly",
+      "quartile": "Q2",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "European Journal of International Relations",
+      "quartile": "Q3",
+      "count": 18,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Party Politics",
+      "quartile": "Q4",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Government and Opposition",
+      "quartile": "Q3",
+      "count": 0,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "West European Politics",
+      "quartile": "Q1",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Democratization",
+      "quartile": "Q3",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Political Geography",
+      "quartile": "Q2",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "PS: Political Science & Politics",
+      "quartile": "Q4",
+      "count": 45,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Annual Review of Political Science",
+      "quartile": "Q1",
+      "count": 0,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Journal of Conflict Resolution",
+      "quartile": "Q4",
+      "count": 33,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Political Studies Review",
+      "quartile": "Q4",
+      "count": 38,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Computational Communication Research",
+      "quartile": "Q4",
+      "count": 30,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Journal of Social Computing",
+      "quartile": "Q4",
+      "count": 11,
+      "clusters": [
+        "compol",
+        "compcomm"
+      ]
+    }
+  ],
+  "journals": [
+    {
+      "title": "Political Communication",
+      "quartile": "Q2",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 5.139,
+      "issn": "1058-4609",
+      "works_count": 1880,
+      "source_id": "https://openalex.org/S27211427"
+    },
+    {
+      "title": "The International Journal of Press/Politics",
+      "quartile": "Q2",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 4.778,
+      "issn": "1940-1612",
+      "works_count": 858,
+      "source_id": "https://openalex.org/S161861253"
+    },
+    {
+      "title": "Journal of Information Technology & Politics",
+      "quartile": "Q4",
+      "clusters": [
+        "polcomm",
+        "compol"
+      ],
+      "two_yr_mean_citedness": 2.065,
+      "issn": "1933-1681",
+      "works_count": 749,
+      "source_id": "https://openalex.org/S104369171"
+    },
+    {
+      "title": "Journalism & Mass Communication Quarterly",
+      "quartile": "Q4",
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 2.258,
+      "issn": "1077-6990",
+      "works_count": 3609,
+      "source_id": "https://openalex.org/S20010350"
+    },
+    {
+      "title": "Mass Communication and Society",
+      "quartile": "Q3",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 2.456,
+      "issn": "1520-5436",
+      "works_count": 1272,
+      "source_id": "https://openalex.org/S153570774"
+    },
+    {
+      "title": "Media, Culture & Society",
+      "quartile": "Q3",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 4.235,
+      "issn": "0163-4437",
+      "works_count": 3516,
+      "source_id": "https://openalex.org/S18522216"
+    },
+    {
+      "title": "European Journal of Communication",
+      "quartile": "Q4",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 0.934,
+      "issn": "0267-3231",
+      "works_count": 2997,
+      "source_id": "https://openalex.org/S49080740"
+    },
+    {
+      "title": "Journalism",
+      "quartile": "Q4",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 2.396,
+      "issn": "1464-8849",
+      "works_count": 2685,
+      "source_id": "https://openalex.org/S111964278"
+    },
+    {
+      "title": "Digital Journalism",
+      "quartile": "Q1",
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 6.083,
+      "issn": "2167-0811",
+      "works_count": 1209,
+      "source_id": "https://openalex.org/S2764497610"
+    },
+    {
+      "title": "Journalism Studies",
+      "quartile": "Q3",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 3.66,
+      "issn": "1461-670X",
+      "works_count": 2308,
+      "source_id": "https://openalex.org/S119437531"
+    },
+    {
+      "title": "Communication Theory",
+      "quartile": "Q1",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 6.735,
+      "issn": "1050-3293",
+      "works_count": 1069,
+      "source_id": "https://openalex.org/S103253184"
+    },
+    {
+      "title": "Journal of Communication",
+      "quartile": "Q1",
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 5.854,
+      "issn": "0021-9916",
+      "works_count": 4851,
+      "source_id": "https://openalex.org/S107737141"
+    },
+    {
+      "title": "Human Communication Research",
+      "quartile": "Q2",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 4.836,
+      "issn": "0360-3989",
+      "works_count": 1766,
+      "source_id": "https://openalex.org/S195553305"
+    },
+    {
+      "title": "Communication Research",
+      "quartile": "Q2",
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 5.616,
+      "issn": "0093-6502",
+      "works_count": 2116,
+      "source_id": "https://openalex.org/S28604305"
+    },
+    {
+      "title": "Communication Methods and Measures",
+      "quartile": "Q2",
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 4.568,
+      "issn": "1931-2458",
+      "works_count": 356,
+      "source_id": "https://openalex.org/S193040567"
+    },
+    {
+      "title": "Science Communication",
+      "quartile": "Q3",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 3.87,
+      "issn": "1075-5470",
+      "works_count": 1643,
+      "source_id": "https://openalex.org/S30803906"
+    },
+    {
+      "title": "Public Understanding of Science",
+      "quartile": "Q3",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 3.899,
+      "issn": "0963-6625",
+      "works_count": 1959,
+      "source_id": "https://openalex.org/S124907306"
+    },
+    {
+      "title": "International Journal of Communication",
+      "quartile": "Q4",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 0.125,
+      "issn": "1932-8036",
+      "works_count": 5196,
+      "source_id": "https://openalex.org/S191319304"
+    },
+    {
+      "title": "Public Relations Review",
+      "quartile": "Q1",
+      "clusters": [
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 5.844,
+      "issn": "0363-8111",
+      "works_count": 4850,
+      "source_id": "https://openalex.org/S193575162"
+    },
+    {
+      "title": "Political Analysis",
+      "quartile": "Q2",
+      "clusters": [
+        "compol"
+      ],
+      "two_yr_mean_citedness": 6.619,
+      "issn": "1047-1987",
+      "works_count": 1239,
+      "source_id": "https://openalex.org/S29331042"
+    },
+    {
+      "title": "Political Science Research and Methods",
+      "quartile": "Q4",
+      "clusters": [
+        "compol"
+      ],
+      "two_yr_mean_citedness": 3.394,
+      "issn": "2049-8470",
+      "works_count": 877,
+      "source_id": "https://openalex.org/S2764571748"
+    },
+    {
+      "title": "Journal of Experimental Political Science",
+      "quartile": "Q4",
+      "clusters": [
+        "compol"
+      ],
+      "two_yr_mean_citedness": 2.412,
+      "issn": "2052-2630",
+      "works_count": 385,
+      "source_id": "https://openalex.org/S4210184980"
+    },
+    {
+      "title": "Research & Politics",
+      "quartile": "Q3",
+      "clusters": [
+        "compol"
+      ],
+      "two_yr_mean_citedness": 3.74,
+      "issn": "2053-1680",
+      "works_count": 613,
+      "source_id": "https://openalex.org/S2738497388"
+    },
+    {
+      "title": "Journal of Computational Social Science",
+      "quartile": "Q2",
+      "clusters": [
+        "compol",
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 5.642,
+      "issn": "2432-2717",
+      "works_count": 495,
+      "source_id": "https://openalex.org/S4210196583"
+    },
+    {
+      "title": "Social Science Computer Review",
+      "quartile": "Q2",
+      "clusters": [
+        "compol",
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 5.065,
+      "issn": "0894-4393",
+      "works_count": 2533,
+      "source_id": "https://openalex.org/S127118166"
+    },
+    {
+      "title": "Big Data & Society",
+      "quartile": "Q1",
+      "clusters": [
+        "compol",
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 7.275,
+      "issn": "2053-9517",
+      "works_count": 1060,
+      "source_id": "https://openalex.org/S2736409588"
+    },
+    {
+      "title": "Policy & Internet",
+      "quartile": "Q3",
+      "clusters": [
+        "compol"
+      ],
+      "two_yr_mean_citedness": 4.921,
+      "issn": "1944-2866",
+      "works_count": 654,
+      "source_id": "https://openalex.org/S2170549"
+    },
+    {
+      "title": "Government Information Quarterly",
+      "quartile": "Q1",
+      "clusters": [
+        "compol"
+      ],
+      "two_yr_mean_citedness": 13.281,
+      "issn": "0740-624X",
+      "works_count": 3239,
+      "source_id": "https://openalex.org/S201710173"
+    },
+    {
+      "title": "New Media & Society",
+      "quartile": "Q3",
+      "clusters": [
+        "compcomm",
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 5.719,
+      "issn": "1461-4448",
+      "works_count": 3937,
+      "source_id": "https://openalex.org/S88603889"
+    },
+    {
+      "title": "Journal of Computer-Mediated Communication",
+      "quartile": "Q1",
+      "clusters": [
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 9.158,
+      "issn": "1083-6101",
+      "works_count": 1214,
+      "source_id": "https://openalex.org/S30594836"
+    },
+    {
+      "title": "Information, Communication & Society",
+      "quartile": "Q4",
+      "clusters": [
+        "compcomm",
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 3.907,
+      "issn": "1369-118X",
+      "works_count": 3271,
+      "source_id": "https://openalex.org/S70010600"
+    },
+    {
+      "title": "Social Media + Society",
+      "quartile": "Q2",
+      "clusters": [
+        "compcomm",
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 6.065,
+      "issn": "2056-3051",
+      "works_count": 1588,
+      "source_id": "https://openalex.org/S2764570952"
+    },
+    {
+      "title": "The Information Society",
+      "quartile": "Q3",
+      "clusters": [
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 4.754,
+      "issn": "0197-2243",
+      "works_count": 1501,
+      "source_id": "https://openalex.org/S144363146"
+    },
+    {
+      "title": "Internet Research",
+      "quartile": "Q2",
+      "clusters": [
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 6.832,
+      "issn": "1066-2243",
+      "works_count": 1936,
+      "source_id": "https://openalex.org/S63576417"
+    },
+    {
+      "title": "Telematics and Informatics",
+      "quartile": "Q1",
+      "clusters": [
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 8.259,
+      "issn": "0736-5853",
+      "works_count": 2907,
+      "source_id": "https://openalex.org/S25720340"
+    },
+    {
+      "title": "Political Psychology",
+      "quartile": "Q2",
+      "clusters": [
+        "psy",
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 2.775,
+      "issn": "0162-895X",
+      "works_count": 3153,
+      "source_id": "https://openalex.org/S141683002"
+    },
+    {
+      "title": "Journal of Social and Political Psychology",
+      "quartile": "Q4",
+      "clusters": [
+        "psy"
+      ],
+      "two_yr_mean_citedness": 1.353,
+      "issn": "2195-3325",
+      "works_count": 485,
+      "source_id": "https://openalex.org/S2764769492"
+    },
+    {
+      "title": "Political Behavior",
+      "quartile": "Q1",
+      "clusters": [
+        "psy",
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 3.811,
+      "issn": "0190-9320",
+      "works_count": 1753,
+      "source_id": "https://openalex.org/S110036823"
+    },
+    {
+      "title": "Public Opinion Quarterly",
+      "quartile": "Q1",
+      "clusters": [
+        "psy",
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 4.239,
+      "issn": "0033-362X",
+      "works_count": 7550,
+      "source_id": "https://openalex.org/S135539873"
+    },
+    {
+      "title": "International Journal of Public Opinion Research",
+      "quartile": "Q2",
+      "clusters": [
+        "psy",
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 2.673,
+      "issn": "0954-2892",
+      "works_count": 1529,
+      "source_id": "https://openalex.org/S12175909"
+    },
+    {
+      "title": "Journal of Elections, Public Opinion and Parties",
+      "quartile": "Q4",
+      "clusters": [
+        "psy",
+        "polcomm"
+      ],
+      "two_yr_mean_citedness": 1.129,
+      "issn": "1745-7289",
+      "works_count": 883,
+      "source_id": "https://openalex.org/S63659422"
+    },
+    {
+      "title": "Electoral Studies",
+      "quartile": "Q3",
+      "clusters": [
+        "psy",
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 2.513,
+      "issn": "0261-3794",
+      "works_count": 3745,
+      "source_id": "https://openalex.org/S124584455"
+    },
+    {
+      "title": "Political Studies",
+      "quartile": "Q3",
+      "clusters": [
+        "gensci",
+        "psy"
+      ],
+      "two_yr_mean_citedness": 2.793,
+      "issn": "0032-3217",
+      "works_count": 4021,
+      "source_id": "https://openalex.org/S90283396"
+    },
+    {
+      "title": "Political Research Quarterly",
+      "quartile": "Q3",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 2.028,
+      "issn": "1065-9129",
+      "works_count": 2536,
+      "source_id": "https://openalex.org/S108349823"
+    },
+    {
+      "title": "Journal of Political Ideologies",
+      "quartile": "Q3",
+      "clusters": [
+        "psy"
+      ],
+      "two_yr_mean_citedness": 2.01,
+      "issn": "1356-9317",
+      "works_count": 687,
+      "source_id": "https://openalex.org/S178007800"
+    },
+    {
+      "title": "American Political Science Review",
+      "quartile": "Q1",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 6.563,
+      "issn": "0003-0554",
+      "works_count": 33565,
+      "source_id": "https://openalex.org/S176007004"
+    },
+    {
+      "title": "American Journal of Political Science",
+      "quartile": "Q1",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 5.618,
+      "issn": "0092-5853",
+      "works_count": 3335,
+      "source_id": "https://openalex.org/S90314269"
+    },
+    {
+      "title": "The Journal of Politics",
+      "quartile": "Q2",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 3.552,
+      "issn": "0022-3816",
+      "works_count": 12558,
+      "source_id": "https://openalex.org/S95650557"
+    },
+    {
+      "title": "Comparative Political Studies",
+      "quartile": "Q1",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 4.811,
+      "issn": "0010-4140",
+      "works_count": 2907,
+      "source_id": "https://openalex.org/S105556297"
+    },
+    {
+      "title": "British Journal of Political Science",
+      "quartile": "Q2",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 4.042,
+      "issn": "0007-1234",
+      "works_count": 2723,
+      "source_id": "https://openalex.org/S95691132"
+    },
+    {
+      "title": "Perspectives on Politics",
+      "quartile": "Q4",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 1.277,
+      "issn": "1537-5927",
+      "works_count": 8877,
+      "source_id": "https://openalex.org/S173657377"
+    },
+    {
+      "title": "Comparative Politics",
+      "quartile": "Q4",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 1.714,
+      "issn": "0010-4159",
+      "works_count": 1654,
+      "source_id": "https://openalex.org/S2764871768"
+    },
+    {
+      "title": "World Politics",
+      "quartile": "Q2",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 4.188,
+      "issn": "0043-8871",
+      "works_count": 2742,
+      "source_id": "https://openalex.org/S143110675"
+    },
+    {
+      "title": "International Organization",
+      "quartile": "Q2",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 4.285,
+      "issn": "0020-8183",
+      "works_count": 4646,
+      "source_id": "https://openalex.org/S160686149"
+    },
+    {
+      "title": "International Studies Quarterly",
+      "quartile": "Q2",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 4.787,
+      "issn": "0020-8833",
+      "works_count": 2867,
+      "source_id": "https://openalex.org/S91639875"
+    },
+    {
+      "title": "European Journal of International Relations",
+      "quartile": "Q3",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 3.392,
+      "issn": "1354-0661",
+      "works_count": 1075,
+      "source_id": "https://openalex.org/S40975480"
+    },
+    {
+      "title": "Party Politics",
+      "quartile": "Q4",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 1.699,
+      "issn": "1354-0688",
+      "works_count": 2586,
+      "source_id": "https://openalex.org/S6959732"
+    },
+    {
+      "title": "Government and Opposition",
+      "quartile": "Q3",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 2.757,
+      "issn": "0017-257X",
+      "works_count": 2809,
+      "source_id": "https://openalex.org/S29411750"
+    },
+    {
+      "title": "West European Politics",
+      "quartile": "Q1",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 5.58,
+      "issn": "0140-2382",
+      "works_count": 3238,
+      "source_id": "https://openalex.org/S179028992"
+    },
+    {
+      "title": "Democratization",
+      "quartile": "Q3",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 3.064,
+      "issn": "1351-0347",
+      "works_count": 2532,
+      "source_id": "https://openalex.org/S110268115"
+    },
+    {
+      "title": "Political Geography",
+      "quartile": "Q2",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 3.826,
+      "issn": "0962-6298",
+      "works_count": 3587,
+      "source_id": "https://openalex.org/S202534398"
+    },
+    {
+      "title": "PS: Political Science & Politics",
+      "quartile": "Q4",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 1.992,
+      "issn": "1049-0965",
+      "works_count": 13967,
+      "source_id": "https://openalex.org/S975761300"
+    },
+    {
+      "title": "Annual Review of Political Science",
+      "quartile": "Q1",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 8.447,
+      "issn": "1094-2939",
+      "works_count": 718,
+      "source_id": "https://openalex.org/S8194976"
+    },
+    {
+      "title": "Journal of Conflict Resolution",
+      "quartile": "Q4",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 1.945,
+      "issn": "0022-0027",
+      "works_count": 3172,
+      "source_id": "https://openalex.org/S20177303"
+    },
+    {
+      "title": "Political Studies Review",
+      "quartile": "Q4",
+      "clusters": [
+        "gensci"
+      ],
+      "two_yr_mean_citedness": 1.317,
+      "issn": "1478-9299",
+      "works_count": 4064,
+      "source_id": "https://openalex.org/S1390998"
+    },
+    {
+      "title": "Computational Communication Research",
+      "quartile": "Q4",
+      "clusters": [
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 1.493,
+      "issn": "2665-9085",
+      "works_count": 137,
+      "source_id": "https://openalex.org/S4210235366"
+    },
+    {
+      "title": "Journal of Social Computing",
+      "quartile": "Q4",
+      "clusters": [
+        "compol",
+        "compcomm"
+      ],
+      "two_yr_mean_citedness": 1.455,
+      "issn": "2688-5255",
+      "works_count": 224,
+      "source_id": "https://openalex.org/S4210224752"
+    }
+  ]
+}

@@ -1,0 +1,1045 @@
+{
+  "journals": [
+    {
+      "title": "Political Communication",
+      "title_openalex": "Political Communication",
+      "issn": "1058-4609",
+      "issn_l": "1058-4609",
+      "source_id": "https://openalex.org/S27211427",
+      "works_count": 1880,
+      "cited_by_count": 82342,
+      "two_yr_mean_citedness": 5.139,
+      "h_index": 144,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "The International Journal of Press/Politics",
+      "title_openalex": "The International Journal of Press/Politics",
+      "issn": "1940-1612",
+      "issn_l": "1040-1620",
+      "source_id": "https://openalex.org/S161861253",
+      "works_count": 858,
+      "cited_by_count": 32516,
+      "two_yr_mean_citedness": 4.778,
+      "h_index": 93,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journal of Information Technology & Politics",
+      "title_openalex": "Journal of Information Technology & Politics",
+      "issn": "1933-1681",
+      "issn_l": "1933-1681",
+      "source_id": "https://openalex.org/S104369171",
+      "works_count": 749,
+      "cited_by_count": 19374,
+      "two_yr_mean_citedness": 2.065,
+      "h_index": 71,
+      "is_oa": false,
+      "clusters": [
+        "polcomm",
+        "compol"
+      ]
+    },
+    {
+      "title": "Journalism & Mass Communication Quarterly",
+      "title_openalex": "Journalism & Mass Communication Quarterly",
+      "issn": "1077-6990",
+      "issn_l": "1077-6990",
+      "source_id": "https://openalex.org/S20010350",
+      "works_count": 3609,
+      "cited_by_count": 77939,
+      "two_yr_mean_citedness": 2.258,
+      "h_index": 130,
+      "is_oa": false,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Mass Communication and Society",
+      "title_openalex": "Mass Communication & Society",
+      "issn": "1520-5436",
+      "issn_l": "1520-5436",
+      "source_id": "https://openalex.org/S153570774",
+      "works_count": 1272,
+      "cited_by_count": 44849,
+      "two_yr_mean_citedness": 2.456,
+      "h_index": 93,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Media, Culture & Society",
+      "title_openalex": "Media Culture & Society",
+      "issn": "0163-4437",
+      "issn_l": "0163-4437",
+      "source_id": "https://openalex.org/S18522216",
+      "works_count": 3516,
+      "cited_by_count": 91666,
+      "two_yr_mean_citedness": 4.235,
+      "h_index": 124,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "European Journal of Communication",
+      "title_openalex": "European Journal of Communication",
+      "issn": "0267-3231",
+      "issn_l": "0267-3231",
+      "source_id": "https://openalex.org/S49080740",
+      "works_count": 2997,
+      "cited_by_count": 54137,
+      "two_yr_mean_citedness": 0.934,
+      "h_index": 108,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journalism",
+      "title_openalex": "Journalism",
+      "issn": "1464-8849",
+      "issn_l": "1464-8849",
+      "source_id": "https://openalex.org/S111964278",
+      "works_count": 2685,
+      "cited_by_count": 68896,
+      "two_yr_mean_citedness": 2.396,
+      "h_index": 115,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Digital Journalism",
+      "title_openalex": "Digital Journalism",
+      "issn": "2167-0811",
+      "issn_l": "2167-0811",
+      "source_id": "https://openalex.org/S2764497610",
+      "works_count": 1209,
+      "cited_by_count": 55512,
+      "two_yr_mean_citedness": 6.083,
+      "h_index": 114,
+      "is_oa": false,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Journalism Studies",
+      "title_openalex": "Journalism Studies",
+      "issn": "1461-670X",
+      "issn_l": "1461-670X",
+      "source_id": "https://openalex.org/S119437531",
+      "works_count": 2308,
+      "cited_by_count": 69579,
+      "two_yr_mean_citedness": 3.66,
+      "h_index": 111,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Communication Theory",
+      "title_openalex": "Communication Theory",
+      "issn": "1050-3293",
+      "issn_l": "1050-3293",
+      "source_id": "https://openalex.org/S103253184",
+      "works_count": 1069,
+      "cited_by_count": 75214,
+      "two_yr_mean_citedness": 6.735,
+      "h_index": 131,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journal of Communication",
+      "title_openalex": "Journal of Communication",
+      "issn": "0021-9916",
+      "issn_l": "0021-9916",
+      "source_id": "https://openalex.org/S107737141",
+      "works_count": 4851,
+      "cited_by_count": 276705,
+      "two_yr_mean_citedness": 5.854,
+      "h_index": 233,
+      "is_oa": false,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Human Communication Research",
+      "title_openalex": "Human Communication Research",
+      "issn": "0360-3989",
+      "issn_l": "0360-3989",
+      "source_id": "https://openalex.org/S195553305",
+      "works_count": 1766,
+      "cited_by_count": 131994,
+      "two_yr_mean_citedness": 4.836,
+      "h_index": 174,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Communication Research",
+      "title_openalex": "Communication Research",
+      "issn": "0093-6502",
+      "issn_l": "0093-6502",
+      "source_id": "https://openalex.org/S28604305",
+      "works_count": 2116,
+      "cited_by_count": 154856,
+      "two_yr_mean_citedness": 5.616,
+      "h_index": 191,
+      "is_oa": false,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Communication Methods and Measures",
+      "title_openalex": "Communication Methods and Measures",
+      "issn": "1931-2458",
+      "issn_l": "1931-2458",
+      "source_id": "https://openalex.org/S193040567",
+      "works_count": 356,
+      "cited_by_count": 25731,
+      "two_yr_mean_citedness": 4.568,
+      "h_index": 64,
+      "is_oa": false,
+      "clusters": [
+        "polcomm",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Science Communication",
+      "title_openalex": "Science Communication",
+      "issn": "1075-5470",
+      "issn_l": "0164-0259",
+      "source_id": "https://openalex.org/S30803906",
+      "works_count": 1643,
+      "cited_by_count": 52536,
+      "two_yr_mean_citedness": 3.87,
+      "h_index": 108,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Public Understanding of Science",
+      "title_openalex": "Public Understanding of Science",
+      "issn": "0963-6625",
+      "issn_l": "0963-6625",
+      "source_id": "https://openalex.org/S124907306",
+      "works_count": 1959,
+      "cited_by_count": 79744,
+      "two_yr_mean_citedness": 3.899,
+      "h_index": 130,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "International Journal of Communication",
+      "title_openalex": "International journal of communication",
+      "issn": "1932-8036",
+      "issn_l": "1932-8036",
+      "source_id": "https://openalex.org/S191319304",
+      "works_count": 5196,
+      "cited_by_count": 40809,
+      "two_yr_mean_citedness": 0.125,
+      "h_index": 77,
+      "is_oa": true,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Public Relations Review",
+      "title_openalex": "Public Relations Review",
+      "issn": "0363-8111",
+      "issn_l": "0363-8111",
+      "source_id": "https://openalex.org/S193575162",
+      "works_count": 4850,
+      "cited_by_count": 133101,
+      "two_yr_mean_citedness": 5.844,
+      "h_index": 157,
+      "is_oa": false,
+      "clusters": [
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Political Analysis",
+      "title_openalex": "Political Analysis",
+      "issn": "1047-1987",
+      "issn_l": "1047-1987",
+      "source_id": "https://openalex.org/S29331042",
+      "works_count": 1239,
+      "cited_by_count": 111191,
+      "two_yr_mean_citedness": 6.619,
+      "h_index": 135,
+      "is_oa": false,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Political Science Research and Methods",
+      "title_openalex": "Political Science Research and Methods",
+      "issn": "2049-8470",
+      "issn_l": "2049-8470",
+      "source_id": "https://openalex.org/S2764571748",
+      "works_count": 877,
+      "cited_by_count": 21620,
+      "two_yr_mean_citedness": 3.394,
+      "h_index": 67,
+      "is_oa": true,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Journal of Experimental Political Science",
+      "title_openalex": "Journal of Experimental Political Science",
+      "issn": "2052-2630",
+      "issn_l": "2052-2630",
+      "source_id": "https://openalex.org/S4210184980",
+      "works_count": 385,
+      "cited_by_count": 8003,
+      "two_yr_mean_citedness": 2.412,
+      "h_index": 43,
+      "is_oa": true,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Research & Politics",
+      "title_openalex": "Research & Politics",
+      "issn": "2053-1680",
+      "issn_l": "2053-1680",
+      "source_id": "https://openalex.org/S2738497388",
+      "works_count": 613,
+      "cited_by_count": 17022,
+      "two_yr_mean_citedness": 3.74,
+      "h_index": 60,
+      "is_oa": true,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Journal of Computational Social Science",
+      "title_openalex": "Journal of Computational Social Science",
+      "issn": "2432-2717",
+      "issn_l": "2432-2717",
+      "source_id": "https://openalex.org/S4210196583",
+      "works_count": 495,
+      "cited_by_count": 6170,
+      "two_yr_mean_citedness": 5.642,
+      "h_index": 37,
+      "is_oa": false,
+      "clusters": [
+        "compol",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Social Science Computer Review",
+      "title_openalex": "Social Science Computer Review",
+      "issn": "0894-4393",
+      "issn_l": "0894-4393",
+      "source_id": "https://openalex.org/S127118166",
+      "works_count": 2533,
+      "cited_by_count": 70202,
+      "two_yr_mean_citedness": 5.065,
+      "h_index": 126,
+      "is_oa": false,
+      "clusters": [
+        "compol",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Big Data & Society",
+      "title_openalex": "Big Data & Society",
+      "issn": "2053-9517",
+      "issn_l": "2053-9517",
+      "source_id": "https://openalex.org/S2736409588",
+      "works_count": 1060,
+      "cited_by_count": 59111,
+      "two_yr_mean_citedness": 7.275,
+      "h_index": 109,
+      "is_oa": true,
+      "clusters": [
+        "compol",
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Policy & Internet",
+      "title_openalex": "Policy & Internet",
+      "issn": "1944-2866",
+      "issn_l": "1944-2866",
+      "source_id": "https://openalex.org/S2170549",
+      "works_count": 654,
+      "cited_by_count": 18509,
+      "two_yr_mean_citedness": 4.921,
+      "h_index": 68,
+      "is_oa": false,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "Government Information Quarterly",
+      "title_openalex": "Government Information Quarterly",
+      "issn": "0740-624X",
+      "issn_l": "0740-624X",
+      "source_id": "https://openalex.org/S201710173",
+      "works_count": 3239,
+      "cited_by_count": 145576,
+      "two_yr_mean_citedness": 13.281,
+      "h_index": 186,
+      "is_oa": false,
+      "clusters": [
+        "compol"
+      ]
+    },
+    {
+      "title": "New Media & Society",
+      "title_openalex": "New Media & Society",
+      "issn": "1461-4448",
+      "issn_l": "1461-4448",
+      "source_id": "https://openalex.org/S88603889",
+      "works_count": 3937,
+      "cited_by_count": 230766,
+      "two_yr_mean_citedness": 5.719,
+      "h_index": 214,
+      "is_oa": false,
+      "clusters": [
+        "compcomm",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journal of Computer-Mediated Communication",
+      "title_openalex": "Journal of Computer-Mediated Communication",
+      "issn": "1083-6101",
+      "issn_l": "1083-6101",
+      "source_id": "https://openalex.org/S30594836",
+      "works_count": 1214,
+      "cited_by_count": 164064,
+      "two_yr_mean_citedness": 9.158,
+      "h_index": 181,
+      "is_oa": true,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Information, Communication & Society",
+      "title_openalex": "Information Communication & Society",
+      "issn": "1369-118X",
+      "issn_l": "1369-118X",
+      "source_id": "https://openalex.org/S70010600",
+      "works_count": 3271,
+      "cited_by_count": 156148,
+      "two_yr_mean_citedness": 3.907,
+      "h_index": 175,
+      "is_oa": false,
+      "clusters": [
+        "compcomm",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Social Media + Society",
+      "title_openalex": "Social Media + Society",
+      "issn": "2056-3051",
+      "issn_l": "2056-3051",
+      "source_id": "https://openalex.org/S2764570952",
+      "works_count": 1588,
+      "cited_by_count": 65707,
+      "two_yr_mean_citedness": 6.065,
+      "h_index": 119,
+      "is_oa": true,
+      "clusters": [
+        "compcomm",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "The Information Society",
+      "title_openalex": "The Information Society",
+      "issn": "0197-2243",
+      "issn_l": "0197-2243",
+      "source_id": "https://openalex.org/S144363146",
+      "works_count": 1501,
+      "cited_by_count": 60707,
+      "two_yr_mean_citedness": 4.754,
+      "h_index": 116,
+      "is_oa": false,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Internet Research",
+      "title_openalex": "Internet Research",
+      "issn": "1066-2243",
+      "issn_l": "1066-2243",
+      "source_id": "https://openalex.org/S63576417",
+      "works_count": 1936,
+      "cited_by_count": 102624,
+      "two_yr_mean_citedness": 6.832,
+      "h_index": 151,
+      "is_oa": false,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Telematics and Informatics",
+      "title_openalex": "Telematics and Informatics",
+      "issn": "0736-5853",
+      "issn_l": "0736-5853",
+      "source_id": "https://openalex.org/S25720340",
+      "works_count": 2907,
+      "cited_by_count": 120345,
+      "two_yr_mean_citedness": 8.259,
+      "h_index": 161,
+      "is_oa": false,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Political Psychology",
+      "title_openalex": "Political Psychology",
+      "issn": "0162-895X",
+      "issn_l": "0162-895X",
+      "source_id": "https://openalex.org/S141683002",
+      "works_count": 3153,
+      "cited_by_count": 157049,
+      "two_yr_mean_citedness": 2.775,
+      "h_index": 178,
+      "is_oa": false,
+      "clusters": [
+        "psy",
+        "gensci"
+      ]
+    },
+    {
+      "title": "Journal of Social and Political Psychology",
+      "title_openalex": "Journal of Social and Political Psychology",
+      "issn": "2195-3325",
+      "issn_l": "2195-3325",
+      "source_id": "https://openalex.org/S2764769492",
+      "works_count": 485,
+      "cited_by_count": 10635,
+      "two_yr_mean_citedness": 1.353,
+      "h_index": 50,
+      "is_oa": true,
+      "clusters": [
+        "psy"
+      ]
+    },
+    {
+      "title": "Political Behavior",
+      "title_openalex": "Political Behavior",
+      "issn": "0190-9320",
+      "issn_l": "0190-9320",
+      "source_id": "https://openalex.org/S110036823",
+      "works_count": 1753,
+      "cited_by_count": 90322,
+      "two_yr_mean_citedness": 3.811,
+      "h_index": 138,
+      "is_oa": false,
+      "clusters": [
+        "psy",
+        "gensci"
+      ]
+    },
+    {
+      "title": "Public Opinion Quarterly",
+      "title_openalex": "Public Opinion Quarterly",
+      "issn": "0033-362X",
+      "issn_l": "0033-362X",
+      "source_id": "https://openalex.org/S135539873",
+      "works_count": 7550,
+      "cited_by_count": 253153,
+      "two_yr_mean_citedness": 4.239,
+      "h_index": 217,
+      "is_oa": false,
+      "clusters": [
+        "psy",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "International Journal of Public Opinion Research",
+      "title_openalex": "International Journal of Public Opinion Research",
+      "issn": "0954-2892",
+      "issn_l": "0954-2892",
+      "source_id": "https://openalex.org/S12175909",
+      "works_count": 1529,
+      "cited_by_count": 32680,
+      "two_yr_mean_citedness": 2.673,
+      "h_index": 87,
+      "is_oa": false,
+      "clusters": [
+        "psy",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Journal of Elections, Public Opinion and Parties",
+      "title_openalex": "Journal of Elections Public Opinion and Parties",
+      "issn": "1745-7289",
+      "issn_l": "1368-9886",
+      "source_id": "https://openalex.org/S63659422",
+      "works_count": 883,
+      "cited_by_count": 17342,
+      "two_yr_mean_citedness": 1.129,
+      "h_index": 63,
+      "is_oa": false,
+      "clusters": [
+        "psy",
+        "polcomm"
+      ]
+    },
+    {
+      "title": "Electoral Studies",
+      "title_openalex": "Electoral Studies",
+      "issn": "0261-3794",
+      "issn_l": "0261-3794",
+      "source_id": "https://openalex.org/S124584455",
+      "works_count": 3745,
+      "cited_by_count": 133606,
+      "two_yr_mean_citedness": 2.513,
+      "h_index": 153,
+      "is_oa": false,
+      "clusters": [
+        "psy",
+        "gensci"
+      ]
+    },
+    {
+      "title": "Political Studies",
+      "title_openalex": "Political Studies",
+      "issn": "0032-3217",
+      "issn_l": "0032-3217",
+      "source_id": "https://openalex.org/S90283396",
+      "works_count": 4021,
+      "cited_by_count": 140440,
+      "two_yr_mean_citedness": 2.793,
+      "h_index": 159,
+      "is_oa": false,
+      "clusters": [
+        "gensci",
+        "psy"
+      ]
+    },
+    {
+      "title": "Political Research Quarterly",
+      "title_openalex": "Political Research Quarterly",
+      "issn": "1065-9129",
+      "issn_l": "1065-9129",
+      "source_id": "https://openalex.org/S108349823",
+      "works_count": 2536,
+      "cited_by_count": 103683,
+      "two_yr_mean_citedness": 2.028,
+      "h_index": 141,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Journal of Political Ideologies",
+      "title_openalex": "Journal of Political Ideologies",
+      "issn": "1356-9317",
+      "issn_l": "1356-9317",
+      "source_id": "https://openalex.org/S178007800",
+      "works_count": 687,
+      "cited_by_count": 17662,
+      "two_yr_mean_citedness": 2.01,
+      "h_index": 57,
+      "is_oa": false,
+      "clusters": [
+        "psy"
+      ]
+    },
+    {
+      "title": "American Political Science Review",
+      "title_openalex": "American Political Science Review",
+      "issn": "0003-0554",
+      "issn_l": "0003-0554",
+      "source_id": "https://openalex.org/S176007004",
+      "works_count": 33565,
+      "cited_by_count": 769915,
+      "two_yr_mean_citedness": 6.563,
+      "h_index": 405,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "American Journal of Political Science",
+      "title_openalex": "American Journal of Political Science",
+      "issn": "0092-5853",
+      "issn_l": "0092-5853",
+      "source_id": "https://openalex.org/S90314269",
+      "works_count": 3335,
+      "cited_by_count": 446896,
+      "two_yr_mean_citedness": 5.618,
+      "h_index": 338,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "The Journal of Politics",
+      "title_openalex": "The Journal of Politics",
+      "issn": "0022-3816",
+      "issn_l": "0022-3816",
+      "source_id": "https://openalex.org/S95650557",
+      "works_count": 12558,
+      "cited_by_count": 305125,
+      "two_yr_mean_citedness": 3.552,
+      "h_index": 243,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Comparative Political Studies",
+      "title_openalex": "Comparative Political Studies",
+      "issn": "0010-4140",
+      "issn_l": "0010-4140",
+      "source_id": "https://openalex.org/S105556297",
+      "works_count": 2907,
+      "cited_by_count": 182934,
+      "two_yr_mean_citedness": 4.811,
+      "h_index": 198,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "British Journal of Political Science",
+      "title_openalex": "British Journal of Political Science",
+      "issn": "0007-1234",
+      "issn_l": "0007-1234",
+      "source_id": "https://openalex.org/S95691132",
+      "works_count": 2723,
+      "cited_by_count": 166028,
+      "two_yr_mean_citedness": 4.042,
+      "h_index": 191,
+      "is_oa": true,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Perspectives on Politics",
+      "title_openalex": "Perspectives on Politics",
+      "issn": "1537-5927",
+      "issn_l": "1537-5927",
+      "source_id": "https://openalex.org/S173657377",
+      "works_count": 8877,
+      "cited_by_count": 137045,
+      "two_yr_mean_citedness": 1.277,
+      "h_index": 170,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Comparative Politics",
+      "title_openalex": "Comparative Politics",
+      "issn": "0010-4159",
+      "issn_l": "0010-4159",
+      "source_id": "https://openalex.org/S2764871768",
+      "works_count": 1654,
+      "cited_by_count": 86844,
+      "two_yr_mean_citedness": 1.714,
+      "h_index": 134,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "World Politics",
+      "title_openalex": "World Politics",
+      "issn": "0043-8871",
+      "issn_l": "0043-8871",
+      "source_id": "https://openalex.org/S143110675",
+      "works_count": 2742,
+      "cited_by_count": 193039,
+      "two_yr_mean_citedness": 4.188,
+      "h_index": 220,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "International Organization",
+      "title_openalex": "International Organization",
+      "issn": "0020-8183",
+      "issn_l": "0020-8183",
+      "source_id": "https://openalex.org/S160686149",
+      "works_count": 4646,
+      "cited_by_count": 326854,
+      "two_yr_mean_citedness": 4.285,
+      "h_index": 274,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "International Studies Quarterly",
+      "title_openalex": "International Studies Quarterly",
+      "issn": "0020-8833",
+      "issn_l": "0020-8833",
+      "source_id": "https://openalex.org/S91639875",
+      "works_count": 2867,
+      "cited_by_count": 155687,
+      "two_yr_mean_citedness": 4.787,
+      "h_index": 180,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "European Journal of International Relations",
+      "title_openalex": "European Journal of International Relations",
+      "issn": "1354-0661",
+      "issn_l": "1354-0661",
+      "source_id": "https://openalex.org/S40975480",
+      "works_count": 1075,
+      "cited_by_count": 75524,
+      "two_yr_mean_citedness": 3.392,
+      "h_index": 140,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Party Politics",
+      "title_openalex": "Party Politics",
+      "issn": "1354-0688",
+      "issn_l": "1354-0688",
+      "source_id": "https://openalex.org/S6959732",
+      "works_count": 2586,
+      "cited_by_count": 81374,
+      "two_yr_mean_citedness": 1.699,
+      "h_index": 125,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Government and Opposition",
+      "title_openalex": "Government and Opposition",
+      "issn": "0017-257X",
+      "issn_l": "0017-257X",
+      "source_id": "https://openalex.org/S29411750",
+      "works_count": 2809,
+      "cited_by_count": 50648,
+      "two_yr_mean_citedness": 2.757,
+      "h_index": 95,
+      "is_oa": true,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "West European Politics",
+      "title_openalex": "West European Politics",
+      "issn": "0140-2382",
+      "issn_l": "0140-2382",
+      "source_id": "https://openalex.org/S179028992",
+      "works_count": 3238,
+      "cited_by_count": 132542,
+      "two_yr_mean_citedness": 5.58,
+      "h_index": 160,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Democratization",
+      "title_openalex": "Democratization",
+      "issn": "1351-0347",
+      "issn_l": "1351-0347",
+      "source_id": "https://openalex.org/S110268115",
+      "works_count": 2532,
+      "cited_by_count": 68392,
+      "two_yr_mean_citedness": 3.064,
+      "h_index": 107,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Political Geography",
+      "title_openalex": "Political Geography",
+      "issn": "0962-6298",
+      "issn_l": "0962-6298",
+      "source_id": "https://openalex.org/S202534398",
+      "works_count": 3587,
+      "cited_by_count": 122062,
+      "two_yr_mean_citedness": 3.826,
+      "h_index": 149,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "PS: Political Science & Politics",
+      "title_openalex": "PS Political Science & Politics",
+      "issn": "1049-0965",
+      "issn_l": "0030-8269",
+      "source_id": "https://openalex.org/S975761300",
+      "works_count": 13967,
+      "cited_by_count": 88331,
+      "two_yr_mean_citedness": 1.992,
+      "h_index": 111,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Annual Review of Political Science",
+      "title_openalex": "Annual Review of Political Science",
+      "issn": "1094-2939",
+      "issn_l": "1094-2939",
+      "source_id": "https://openalex.org/S8194976",
+      "works_count": 718,
+      "cited_by_count": 133700,
+      "two_yr_mean_citedness": 8.447,
+      "h_index": 195,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Journal of Conflict Resolution",
+      "title_openalex": "Journal of Conflict Resolution",
+      "issn": "0022-0027",
+      "issn_l": "0022-0027",
+      "source_id": "https://openalex.org/S20177303",
+      "works_count": 3172,
+      "cited_by_count": 193515,
+      "two_yr_mean_citedness": 1.945,
+      "h_index": 204,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Political Studies Review",
+      "title_openalex": "Political Studies Review",
+      "issn": "1478-9299",
+      "issn_l": "1478-9299",
+      "source_id": "https://openalex.org/S1390998",
+      "works_count": 4064,
+      "cited_by_count": 17761,
+      "two_yr_mean_citedness": 1.317,
+      "h_index": 64,
+      "is_oa": false,
+      "clusters": [
+        "gensci"
+      ]
+    },
+    {
+      "title": "Computational Communication Research",
+      "title_openalex": "Computational Communication Research",
+      "issn": "2665-9085",
+      "issn_l": "2665-9085",
+      "source_id": "https://openalex.org/S4210235366",
+      "works_count": 137,
+      "cited_by_count": 1223,
+      "two_yr_mean_citedness": 1.493,
+      "h_index": 19,
+      "is_oa": true,
+      "clusters": [
+        "compcomm"
+      ]
+    },
+    {
+      "title": "Journal of Social Computing",
+      "title_openalex": "Journal of Social Computing",
+      "issn": "2688-5255",
+      "issn_l": "2688-5255",
+      "source_id": "https://openalex.org/S4210224752",
+      "works_count": 224,
+      "cited_by_count": 1306,
+      "two_yr_mean_citedness": 1.455,
+      "h_index": 17,
+      "is_oa": true,
+      "clusters": [
+        "compol",
+        "compcomm"
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "title": "Journal of Social Computing",
+      "issn": "2689-1258"
+    },
+    {
+      "title": "Computational Communication Research",
+      "issn": "2666-0039"
+    }
+  ],
+  "skipped": [
+    {
+      "title": "Political Communication Review",
+      "reason": "缺 ISSN"
+    }
+  ]
+}
