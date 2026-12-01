@@ -1,0 +1,56 @@
+{
+  "doi": "10.1017/pan.2026.10072",
+  "read_at": "2026-12-01",
+  "depth": "全文精读",
+  "sections": [
+    {
+      "no": "01",
+      "title": "标题与摘要",
+      "text": "研究对象：政治学者越来越多地用推土机距离（EMD / Wasserstein 距离）衡量两组偏好分布的相似度。本文指出，经验 EMD 因经验概率测度的抽样变异而存在系统性向上（正）偏差，这一问题常被忽视，在高维或稀疏场景（如 conjoint 实验的画像分布）尤为严重；并论证标准 bootstrap 置信区间并不能纠正该偏差，进而提出一套基于置换（permutation）的零校准框架用于更稳健的假设检验。\n\n主要发现：bootstrap 是从已含噪声的经验分配中重抽样，只会复制有限样本基线、无法恢复真实总体距离；置换校准作为非参数方法，不依赖方向或分布形状假设，能在零假设下校准有限样本噪声、稀疏支撑与设计结构带来的向上偏差。四组蒙特卡洛模拟验证了该框架的可用性，方法可推广到共同度量空间上任意两概率分布的经验比较。"
+    },
+    {
+      "no": "02",
+      "title": "引言：背景、动机与目标",
+      "text": "背景：评估民众与精英（或不同群体）偏好的一致性与分布异同，是政治科学长期关注的问题；偏好分布的趋同与分化是冲突与合作的基础。传统做法比较均值、比较累积分布函数重叠度，或用 Bhattacharyya 系数比较 PDF，但这些方法会丢弃分布形状与位置信息、需要任意的分箱量化决策，也难以自然扩展到一维以上。\n\n动机：EMD 被引入政治科学用于比较偏好分布（Lupu, Selios & Warner 2017），能在画像之间纳入距离信息，但既有应用多是大样本、低维度，恰好缓解了有限样本失真；随着用例拓宽到高维、稀疏结构，向上偏差的风险被掩盖。\n\n目标：刻画经验 EMD 向上偏差的来源与加重条件，说明为何 bootstrap 不能作为纠正手段，并提出可实现、非参数的置换零校准方法，给出模拟证据与适用边界。"
+    },
+    {
+      "no": "03",
+      "title": "理论综述",
+      "text": "第一，偏好一致性测度脉络：从均值差、CDF 重叠（Golder & Stramski 2010）到 Bhattacharyya 系数（Bhattacharyya 1946），传统方法在多维与形状信息上存在局限；EMD 作为最优传输测度，能把支撑点之间的地面距离纳入比较（Kantorovich 1960；Panaretos & Zemel 2019）。\n\n第二，有限样本统计推断脉络：bootstrap 作为非参数推断工具（Mooney & Duval 1993）被广泛用于聚类、多维量表等场景，但重抽样继承的是含噪经验分布；Wasserstein 经验估计的收敛误差随维度上升而恶化（Fournier & Guillin 2015）。\n\n第三，conjoint 实验脉络：多维偏好常由因素设计、尤其是 conjoint 实验测量（Hainmueller, Hopkins & Yamamoto 2014；Bansak et al. 2021），其画像组合空间随属性与水平数快速膨胀，形成稀疏数据结构，正是 EMD 向上偏差被放大的典型场景。"
+    },
+    {
+      "no": "04",
+      "title": "研究问题",
+      "text": "RQ1　经验 EMD 的向上偏差来自何处？在样本量、维度、稀疏程度等什么条件下被放大？\n\nRQ2　标准 bootstrap 不确定性区间能否作为对经验 EMD 向上偏差的纠正？为什么？\n\nRQ3　能否在不施加方向、分布连续性或形状假设的前提下，建立一套零校准框架来判断观测到的经验距离是否超出有限样本噪声所能解释的范围？该框架在 W1、W2 及不同数据结构上的适用性如何？"
+    },
+    {
+      "no": "05",
+      "title": "研究设计",
+      "text": "设计类型：方法学论文，以蒙特卡洛模拟为主、conjoint 画像分布为示例，不依赖真实调查样本。\n\n偏差来源分析：区分经验测度抽样变异造成的有限样本向上偏差；讨论样本量不对称（基线样本 N 与比较组 M 不等）限制基线作为精确零校准的能力；刻画从低维连续数据转向稀疏结构时偏差如何加重。\n\n稀疏性示例：标准 conjoint 设计含 A 个属性、属性 a 有 La 个水平，支撑空间规模 K=∏La；例如 6 个属性、各 3 水平时 K=729，目标经验分布需在数百至上千类别间分配概率质量，形成大量空格或弱支撑格。\n\n校准框架：基于置换标签生成零假设分布，把该分布作为基础推断对象，用以映射并校准固有有限样本向上偏差；属非参数方法，不要求连续性等刚性假设。框架同时适用于 W1 与 W2 距离。\n\n验证：通过四组蒙特卡洛模拟检验框架在不同样本量、维度与稀疏度下的表现；模拟代码与数据存入 Harvard Dataverse（Hung 2026，DOI:10.7910/DVN/ZF60N9）。"
+    },
+    {
+      "no": "06",
+      "title": "主要发现",
+      "text": "发现一（向上偏差随维度与稀疏性加重）：经验 EMD 在高维、稀疏支撑下的有限样本失真比低维大样本情形更严重；conjoint 画像分布是偏差放大的典型结构。\n\n发现二（bootstrap 不能纠正偏差）：bootstrap 从已含噪声的经验分配重抽样，倾向复制有限样本基线而非恢复总体真实距离，因此其不确定性区间不能当作对向上偏差的修正。\n\n发现三（置换校准有效且假设更弱）：置换零校准在无需方向或分布形状假设的前提下，可判断观测距离是否超出零假设下有限样本噪声、稀疏支撑与设计结构所能解释的范围；相对需要连续性等刚性假设的替代估计量，更贴合政治科学数据的实际条件。"
+    },
+    {
+      "no": "07",
+      "title": "结论与讨论",
+      "text": "核心论断：最优传输借助支撑点间的几何差异比较分布，经验收敛在高维空间恶化，因此使用 EMD 时需额外谨慎；即便用例恰为低维大样本、偏差较小，承认并处理该偏差也会增强结论稳健性。随着 EMD 被推广到更多数据结构，这类有限样本失真对政治科学研究会越来越重要。\n\n推广：正偏差问题不限于 EMD，所提校准逻辑可用于为任何“原始量级易被过度解读”的统计量建立有限样本零参照；方法也不限于偏好分布，凡共同度量空间上两概率分布、且支撑点间地面距离有实质意义的经验比较均可使用。\n\n概念定位：与把置换仅当作提取 p 值的中间步骤不同，本文把置换分布视为基础推断对象，利用零假设下样本空间的完整几何轮廓，而不是压缩成单一局部阈值。\n\n边界：模拟覆盖的参数范围有限；框架以支撑点间距离具有实质意义为前提，距离定义不当会直接影响比较结果。"
+    },
+    {
+      "no": "08",
+      "title": "重要参考文献",
+      "list": [
+        "Lupu, N., Selios, L., & Warner, Z. (2017). A New Measure of Congruence: The Earth Mover’s Distance. Political Analysis, 25(1), 95–113.",
+        "Golder, M., & Stramski, J. (2010). Ideological Congruence and Electoral Institutions. American Journal of Political Science, 54(1), 90–106.",
+        "Hainmueller, J., Hopkins, D. J., & Yamamoto, T. (2014). Causal Inference in Conjoint Analysis: Understanding Multidimensional Choices Via Stated Preference Experiments. Political Analysis, 22(1), 1–30.",
+        "Bansak, K., Hainmueller, J., Hopkins, D. J., & Yamamoto, T. (2021). Conjoint Survey Experiments. In Advances in Experimental Political Science, Cambridge University Press.",
+        "Panaretos, V. M., & Zemel, Y. (2019). Statistical Aspects of Wasserstein Distances. Annual Review of Statistics and Its Application, 6, 405–431.",
+        "Mooney, C. Z., & Duval, R. D. (1993). Bootstrapping: A Nonparametric Approach to Statistical Inference. SAGE.",
+        "Bhattacharyya, A. (1946). On a Measure of Divergence between Two Multinomial Populations. Sankhyā, 7(4), 401–406.",
+        "Hung, B. (2026). Replication Data for: The Earth Moves, but So Does the Bias. Harvard Dataverse. https://doi.org/10.7910/DVN/ZF60N9."
+      ]
+    }
+  ]
+}

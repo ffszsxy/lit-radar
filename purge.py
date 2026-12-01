@@ -43,38 +43,40 @@ def main():
         return
 
     done = {d.strip().lower() for d in json.load(open(SUMMARIES, encoding="utf-8"))}
-    index = json.load(open(INDEX, encoding="utf-8"))
+    index = json.load(open(INDEX, encoding="utf-8")) if os.path.exists(INDEX) else []
     prefixes = {doi_to_slug_prefix(d) for d in done}
 
-    keep, drop = [], []
-    for item in index:
-        slug = (item.get("slug") or "").lower()
-        if any(slug.startswith(p) for p in prefixes):
-            drop.append(item)
-        else:
-            keep.append(item)
+    def matches(slug):
+        s = (slug or "").lower()
+        return any(s.startswith(p) for p in prefixes)
 
+    # 直接按精读 DOI 前缀扫描目录下全部 pdf/txt，不依赖 index.json 是否收录
+    import glob
+    dropped_files = 0
     freed = 0
-    removed = 0
-    for item in drop:
-        for ext in (".pdf", ".txt"):
-            f = os.path.join(FT_DIR, item["slug"] + ext)
-            if os.path.exists(f):
+    removed = []
+    for ext in (".pdf", ".txt"):
+        for f in glob.glob(os.path.join(FT_DIR, "*" + ext)):
+            slug = os.path.splitext(os.path.basename(f))[0]
+            if matches(slug):
                 freed += os.path.getsize(f)
-                removed += 1
+                dropped_files += 1
+                removed.append(slug)
                 if not args.dry_run:
                     os.remove(f)
 
-    if not args.dry_run:
+    # index.json 同步移除已精读条目
+    keep = [item for item in index if not matches(item.get("slug", ""))]
+    if not args.dry_run and os.path.exists(INDEX):
         json.dump(keep, open(INDEX, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     verb = "将删除" if args.dry_run else "已删除"
-    print(f"{verb} {len(drop)} 篇论文的本地全文，共 {removed} 个文件，释放 {human(freed)}")
+    print(f"{verb} {len(done)} 篇已精读论文对应的本地文件，共 {dropped_files} 个文件，释放 {human(freed)}")
     if args.dry_run:
-        for item in drop[:8]:
-            print("  -", item["slug"][:70])
-        if len(drop) > 8:
-            print(f"  … 另有 {len(drop) - 8} 篇")
+        for slug in removed[:8]:
+            print("  -", slug[:70])
+        if len(removed) > 8:
+            print(f"  … 另有 {len(removed) - 8} 个文件")
         print("（这是 dry-run，未改动任何文件；去掉 --dry-run 才真正删除）")
     else:
         print(f"index.json 保留 {len(keep)} 条待读全文")

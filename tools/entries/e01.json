@@ -1,0 +1,56 @@
+{
+  "doi": "10.1017/s0003055426102238",
+  "read_at": "2026-12-01",
+  "depth": "全文精读",
+  "sections": [
+    {
+      "no": "01",
+      "title": "标题与摘要",
+      "text": "研究对象：当政客不是在估计聚合民意，而是在面对具体的个体选民时，他们以往在民意感知中反复出现的三类认知偏差是否仍然存在——保守倾向偏差（高估选民偏保守）、特权偏差（对特权背景选民判断更准）、投射偏差（高估选民与自己观点一致）。\n\n主要发现：在对个体选民做推断时，保守偏差与特权偏差基本消失；但投射偏差依然存在，而且当政客本人与所面对选民的画像越相似时，投射造成的判断误差被进一步放大，政策议题上尤为明显。"
+    },
+    {
+      "no": "02",
+      "title": "引言：背景、动机与目标",
+      "text": "背景：过去六十年、四十多项研究一致发现，政客对选民偏好的感知总体与现实正相关，但个体层面存在明显感知误差，其中最常见的是保守偏差、特权偏差与投射偏差。这些第二层级信念（对他人信念的信念）对选举问责理论和代议规范理论都构成挑战：问责理论假设政客有强动机掌握选民偏好，规范代议理论则假定实质性代表需要政客具备良好的认知与沟通。\n\n动机：既有研究无一例外都让政客对聚合民意（选区整体、本党选民或公众）做数值估计，外部效度存疑。现实中政客高度依赖与个体选民面对面接触得来的信息，并据此判断个体动机与诉求；面向个体的推断任务与形成集体民意判断并不相同，却常被忽视。\n\n目标：检验上述三类感知误差在政客思考具体个体选民（而非聚合选区）时是否仍然成立，并据此讨论对代议理论的含义。"
+    },
+    {
+      "no": "03",
+      "title": "理论综述",
+      "text": "文章沿三条已有研究脉络搭建分析。\n\n第一，精英感知准确性脉络：政客对民意的估计与真实民意之间的偏差，长期以地方公投、普查或民调为真值基准（Miller & Stokes 1963；Broockman & Skovron 2018；Erikson, Luttbeg & Holloway 1975；Walgrave, Soontjens & Sevenans 2022）。测量时政客被要求对群体层面的政策支持率或意识形态倾向给出数值。\n\n第二，三类偏差的既有证据：保守偏差指政客倾向把选民估得更保守；特权偏差指政客对教育、阶层等更特权背景的选民判断更准，与政治不平等、政策偏向富裕群体的讨论相连（Bartels 2016；Gilens & Page 2014；Hacker & Pierson 2010）；投射偏差又称自我中心偏差，即过度高估选民与自己观点一致，制造“虚假共识”，在瑞典议员、法国候选人、美国州级政客等样本中反复出现（Clausen, Holmberg & deHaven Smith 1983；Converse & Pierce 1986；Esaiasson & Holmberg 1996）。\n\n第三，代表性与社会位置脉络：政客本身并非选民的代表性样本，其阶层、职业背景系统性偏向特权群体（Carnes 2013），这为投射偏差和特权偏差提供了社会结构基础。"
+    },
+    {
+      "no": "04",
+      "title": "研究问题",
+      "text": "核心问题可归纳为三点：\n\nRQ1　当政客面对的是随机生成的个体选民画像、而非聚合选区时，是否仍存在保守倾向偏差（系统性高估选民偏保守）？\n\nRQ2　此情境下是否仍存在特权偏差（对特权背景选民判断更准确）？\n\nRQ3　投射偏差是否延续？若延续，政客本人与选民画像在社会属性、政策立场上的相似性，是否会调节投射误差的大小？"
+    },
+    {
+      "no": "05",
+      "title": "研究设计",
+      "text": "设计类型：面向精英的在线调查实验，以加拿大政客为样本。\n\n精英样本：1,411 名加拿大当选政客，在市镇人口规模、省份、地区、职务与性别等可观测特征上对全体政客总体具有代表性。每名政客完成三个不同随机生成的虚拟选民画像的判断任务，共得到 4,179 个选民感知判断。\n\n画像随机化：虚拟选民在年龄、性别、种族身份、移民身份、在本市居住年限、教育程度、住房状况、联邦政党归属等类别上随机组合。政客先判断该选民的左右意识形态自评（0–10 量表），再判断其在七项政策议题中随机抽取的一项上的态度（强烈不同意到强烈同意，另含“无意见”）；同时另问政客本人的意识形态与立场，供投射分析使用。\n\n真值基准：平行采集加拿大市政晴雨表（Canadian Municipal Barometer）2025 年全国代表性民调 6,333 名加拿大人，年龄、性别、教育、省份、语言配额抽样，题目措辞与画像类别一一对应。据此拟合多层模型，预测每一画像组合的真实意识形态与政策立场；模型纳入市镇层三项预测变量：2021 联邦选举政党支持率、（对数）市镇人口规模、（对数）人口密度，以控制市镇间基线差异。\n\n分析：把政客对画像的感知与模型预测的真实立场对比，分别估计保守偏差、特权偏差与投射偏差，并检验画像与政客本人属性是否一致时投射误差的差异。"
+    },
+    {
+      "no": "06",
+      "title": "主要发现",
+      "text": "发现一（保守偏差消失）：面向个体选民画像时，政客并未表现出系统性高估选民偏保守的倾向。\n\n发现二（特权偏差消失）：对特权背景与非特权背景选民的判断准确度不再出现明显落差。\n\n发现三（投射偏差延续且被相似性放大）：政客仍倾向把自身立场投射到选民身上；当画像在属性或政策立场上与政客本人一致时，投射造成的误差比不一致时更大。政策议题上的投射偏差强于意识形态自评任务。"
+    },
+    {
+      "no": "07",
+      "title": "结论与讨论",
+      "text": "核心论断：在政客与个体选民直接接触、依赖个体层面信息开展判断的工作环节中，他们比面对聚合民意时更少受保守高估和特权偏向的影响；最顽固的误差是投射，尤其是把自己的政策偏好外推给选民。\n\n含义：在依赖个体选民信息、缺少聚合民意来源的基层政府，代表质量可能更稳；高层官员同样频繁直接接触选民，且相对民调等间接信号更看重一对一接触，个体层面的感知渠道可能帮助形成更完整、更有层次的民意概念。这也为一个长期落差提供了潜在解释：文献记录了聚合层面普遍的感知误差，但整体政策响应与公众偏好大体吻合——直接的个体接触渠道可能部分对冲了聚合判断中的偏差。\n\n边界：样本为加拿大政客，个体画像为虚拟情境；投射偏差在真实、有立场交锋的面对面互动中的强度，仍需后续研究检验。"
+    },
+    {
+      "no": "08",
+      "title": "重要参考文献",
+      "list": [
+        "Broockman, D. E., & Skovron, C. (2018). Bias in Perceptions of Public Opinion among Political Elites. American Political Science Review, 112(3), 542–563.",
+        "Converse, P. E., & Pierce, R. (1986). Political Representation in France. Cambridge, MA: Harvard University Press.",
+        "Carnes, N. (2013). White-Collar Government: The Hidden Role of Class in Economic Policy Making. Chicago: University of Chicago Press.",
+        "Bartels, L. M. (2016). Unequal Democracy: The Political Economy of the New Gilded Age (2nd ed.). Princeton, NJ: Princeton University Press.",
+        "Clausen, A. R., Holmberg, S., & deHaven Smith, L. (1983). Contextual Factors in the Accuracy of Leader Perceptions of Constituents’ Views. The Journal of Politics, 45(2), 449–472.",
+        "Belchior, A. M. (2014). Explaining MPs’ Perceptions of Voters’ Positions in a Party-Mediated Representation System. Party Politics, 20(3), 403–415.",
+        "Adams, J., Clark, M., Ezrow, L., & Glasgow, G. (2004). Understanding Change and Stability in Party Ideologies: Do Parties Respond to Public Opinion or to Past Election Results? British Journal of Political Science, 34(4), 589–610.",
+        "Bursztyn, L., & Yang, D. Y. (2022). Misperceptions about Others. Annual Review of Economics, 14, 425–452."
+      ]
+    }
+  ]
+}

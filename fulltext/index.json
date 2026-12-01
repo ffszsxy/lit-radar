@@ -1,189 +1,387 @@
 [
-  {
-    "slug": "10-1007-s42001-026-00494-z-FinTime-Fuse-a-multimoda",
-    "title": "FinTime-Fuse: a multimodal LLM for aligning news and financial time-series in enhanced forecasting"
-  },
-  {
-    "slug": "10-1007-s11109-026-10208-w-Distinction-Without-a-Di",
-    "title": "Distinction Without a Difference: American Public Opinion on Immigrants and Refugees"
-  },
-  {
-    "slug": "10-1017-s0003055426101865-When-Business-Speaks-Leg",
-    "title": "When Business Speaks, Legislators Listen: Experimental and Qualitative Evidence from Brazil"
-  },
-  {
-    "slug": "10-1017-s1537592726106434-Embodying-Hope-Choreogra",
-    "title": "Embodying Hope: Choreographies of Presence and Reiterative Endurance in Latin American Feminist Protest"
-  },
-  {
-    "slug": "10-1017-s1537592726106331-Rebuilding-Trust-in-High",
-    "title": "Rebuilding Trust in Higher Education: Strategies for Addressing the “Diploma Divide”"
-  },
-  {
-    "slug": "10-1017-s1537592726106318-Possessive-Familialism-a",
-    "title": "Possessive Familialism and the Crisis of Democracy in the United States"
-  },
-  {
-    "slug": "10-1017-s0003055425101147-PSR-volume-120-issue-4-C",
-    "title": "PSR volume 120 issue 4 Cover and Back matter"
-  },
-  {
-    "slug": "10-1017-s0003055425101135-PSR-volume-120-issue-4-C",
-    "title": "PSR volume 120 issue 4 Cover and Front matter"
-  },
-  {
-    "slug": "10-1017-s000305542610207x-Economic-Self-Interest-a",
-    "title": "Economic Self-Interest and Support for Redistribution: New Evidence Using Election Results Data"
-  },
-  {
-    "slug": "10-1017-pan-2026-10063-Generalizing-Causal-Effe",
-    "title": "Generalizing Causal Effects with Noncompliance: Application to Deep Canvassing Experiments"
-  },
-  {
-    "slug": "10-1017-s0003055426101907-When-Politics-Enters-the",
-    "title": "When Politics Enters the Waiting Room: Far-Right Electoral Victories Exacerbate Discrimination in Access to Healthcare",
-    "journal": "American Political Science Review",
-    "doi": "10.1017/s0003055426101907",
-    "chars": 105978
-  },
-  {
-    "slug": "10-1007-s11109-026-10221-z-Beliefs-About-Public-Opi",
-    "title": "Beliefs About Public Opinion and the Perceived Legitimacy of Policy Decisions",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10221-z",
-    "chars": 80688
-  },
-  {
-    "slug": "10-1007-s11109-026-10213-z-What-Drives-Voter-Bias-A",
-    "title": "What Drives Voter Bias Against Muslim Politicians? An Experimental Examination",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10213-z",
-    "chars": 74128
-  },
-  {
-    "slug": "10-1017-s0003055426102019-The-Symbolic-Politics-of",
-    "title": "The Symbolic Politics of Housing",
-    "journal": "American Political Science Review",
-    "doi": "10.1017/s0003055426102019",
-    "chars": 107578
-  },
-  {
-    "slug": "10-1007-s11109-026-10218-8-Immigration-and-National",
-    "title": "Immigration and Nationalistic Attitudes: Panel Evidence from Chile",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10218-8",
-    "chars": 80032
-  },
-  {
-    "slug": "10-1007-s11109-026-10210-2-The-Labour-Market-Link-A",
-    "title": "The Labour Market Link: An explanation of Brexit support",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10210-2",
-    "chars": 91166
-  },
-  {
-    "slug": "10-1017-s1049096526103096-Introduction-to-Forecast",
-    "title": "Introduction to Forecasting the 2026 US Midterm Elections Special Issue at PS: Political Science & Politics",
-    "journal": "PS: Political Science & Politics",
-    "doi": "10.1017/s1049096526103096",
-    "chars": 41230
-  },
-  {
-    "slug": "10-1017-s1049096526103060-Forecasting-the-US-Midte",
-    "title": "Forecasting the US Midterm Congressional Elections Without Poll Data",
-    "journal": "PS: Political Science & Politics",
-    "doi": "10.1017/s1049096526103060",
-    "chars": 34277
-  },
-  {
-    "slug": "10-1017-s1537592726106410-Opinionrot-Toward-a-Theo",
-    "title": "Opinionrot: Toward a Theory of Collective Reasoning Decay in the Age of Synthetic Consensus",
-    "journal": "Perspectives on Politics",
-    "doi": "10.1017/s1537592726106410",
-    "chars": 78992
-  },
-  {
-    "slug": "10-1017-s1049096526102923-Citizen-forecasts-and-th",
-    "title": "Citizen forecasts and the 2026 us congressional midterm elections: Do americans still expect the iron law to hold?",
-    "journal": "PS: Political Science & Politics",
-    "doi": "10.1017/s1049096526102923",
-    "chars": 32074
-  },
-  {
-    "slug": "10-1017-psrm-2026-10137-Private-sector-support-f",
-    "title": "Private-sector support for programmatic candidates: evidence from a Senegalese election",
-    "journal": "Political Science Research and Methods",
-    "doi": "10.1017/psrm.2026.10137",
-    "chars": 36279
-  },
-  {
-    "slug": "10-5964-jspp-17719-The-tyranny-of-the-ideal",
-    "title": "The tyranny of the ideal self: Neoliberal subjectivation, emotional distress, and forms of resistance in young women",
-    "journal": "Journal of Social and Political Psychology",
-    "doi": "10.5964/jspp.17719",
-    "chars": 89832
-  },
-  {
-    "slug": "10-1007-s11109-026-10202-2-Do-Appeals-to-the-Diaspo",
-    "title": "Do Appeals to the Diaspora Affect their Attachment to the Homeland? Findings from Jewish-Americans before and during the Israel-Hamas War",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10202-2",
-    "chars": 102534
-  },
-  {
-    "slug": "10-1017-s1049096526102509-The-Role-of-Identity-Rel",
-    "title": "The Role of Identity-Related Issues in Partisan Shifts Among White Americans, 2016–2020",
-    "journal": "PS: Political Science & Politics",
-    "doi": "10.1017/s1049096526102509",
-    "chars": 37591
-  },
-  {
-    "slug": "10-1007-s11109-026-10217-9-Daughters-and-Political-",
-    "title": "Daughters and Political Preferences of Politicians: A Preregistered Prospective Study on Swedish Politicians",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10217-9",
-    "chars": 71718
-  },
-  {
-    "slug": "10-1007-s11109-026-10194-z-Misperceptions-of-Male-B",
-    "title": "Misperceptions of Male Bias Against Female Candidates: An Obstacle to Women’s Political Representation?",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10194-z",
-    "chars": 84024
-  },
-  {
-    "slug": "10-1007-s11109-026-10207-x-Voice-After-Exit-the-Pri",
-    "title": "Voice After Exit: the Prioritization of Homeland-Facing Foreign Policy Among the Hong Kong Diaspora",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10207-x",
-    "chars": 112376
-  },
-  {
-    "slug": "10-1007-s11109-026-10216-w-Relational-Clientelism-I",
-    "title": "Relational Clientelism, Information Processing, and Accountability",
-    "journal": "Political Behavior",
-    "doi": "10.1007/s11109-026-10216-w",
-    "chars": 86138
-  },
-  {
-    "slug": "10-1017-s1049096526103072-A-District-Level-Forecas",
-    "title": "A District-Level Forecast of the 2026 U.S. House of Representatives Midterm Elections",
-    "journal": "PS: Political Science & Politics",
-    "doi": "10.1017/s1049096526103072",
-    "chars": 57991
-  },
-  {
-    "slug": "10-1017-s1049096526103084-Polling-Without-People-C",
-    "title": "Polling Without People: Can Silicon Samples of CASM-Inspired LLM Personae Mimic Human Respondents in Pre-Election Polling?",
-    "journal": "PS: Political Science & Politics",
-    "doi": "10.1017/s1049096526103084",
-    "chars": 50242
-  },
-  {
-    "slug": "10-1017-s1049096526103047-Updating-the-Fundamental",
-    "title": "Updating the Fundamentals: Forecasting the 2026 Midterm Election Post-Gallup",
-    "journal": "PS: Political Science & Politics",
-    "doi": "10.1017/s1049096526103047",
-    "chars": 33764
-  }
+ {
+  "slug": "10-1017-psrm-2026-10151-Vox-employee-green-worke",
+  "title": "Vox employee: green workers and corporate climate action",
+  "journal": "Political Science Research and Methods",
+  "doi": "10.1017/psrm.2026.10151",
+  "chars": 83426
+ },
+ {
+  "slug": "10-1017-s1049096526102595-Polarization-and-Disorde",
+  "title": "Polarization and Disorder in America’s Trade and Climate Politics",
+  "journal": "PS: Political Science & Politics",
+  "doi": "10.1017/s1049096526102595",
+  "chars": 54359
+ },
+ {
+  "slug": "10-1017-s1049096526102601-Mandatory-Civic-Educatio",
+  "title": "Mandatory Civic Education in Public Universities: The Case of the South Carolina REACH Act",
+  "journal": "PS: Political Science & Politics",
+  "doi": "10.1017/s1049096526102601",
+  "chars": 45546
+ },
+ {
+  "slug": "10-1017-s0007123426101835-Regional-Deprivation-Ind",
+  "title": "Regional Deprivation, Individual Prospects, and Political Resentment",
+  "journal": "British Journal of Political Science",
+  "doi": "10.1017/s0007123426101835",
+  "chars": 82573
+ },
+ {
+  "slug": "10-1017-s0007123426101860-Breaking-into-the-Public",
+  "title": "Breaking into the Public Sphere: How Protest Tactics Shape Media Visibility",
+  "journal": "British Journal of Political Science",
+  "doi": "10.1017/s0007123426101860",
+  "chars": 86438
+ },
+ {
+  "slug": "10-1017-s1537592726106100-Democracy-in-Hard-Times",
+  "title": "Democracy in Hard Times",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106100",
+  "chars": 122199
+ },
+ {
+  "slug": "10-1017-s1537592726105040-Making-War-Safe-for-Capi",
+  "title": "Making War Safe for Capitalism: The World Bank, IMF, and The Conflict in Ukraine. By Elliot Dolan-Evans. Bristol: Bristol University Press, 2025. 233p.",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726105040",
+  "chars": 18484
+ },
+ {
+  "slug": "10-1017-s1537592726106264-Proving-International-Cr",
+  "title": "Proving International Crimes. By Yvonne McDermott. Oxford: Oxford University Press, 2024. 207p.",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106264",
+  "chars": 17879
+ },
+ {
+  "slug": "10-1017-s1537592726106239-Response-to-Yvonne-McDer",
+  "title": "Response to Yvonne McDermott’s Review of State-Committed Mass Atrocities in Civil Wars: When… And Why?",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106239",
+  "chars": 5932
+ },
+ {
+  "slug": "10-1017-s1537592726106173-Peace-and-the-Politics-o",
+  "title": "Peace and the Politics of Memory",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106173",
+  "chars": 7378
+ },
+ {
+  "slug": "10-1017-s1537592725103228-PPS-volume-24-issue-4-Co",
+  "title": "PPS volume 24 issue 4 Cover and Back matter",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592725103228",
+  "chars": 15661
+ },
+ {
+  "slug": "10-1017-s1537592726106185-Rethinking-the-Politics-",
+  "title": "Rethinking the Politics of Repair",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106185",
+  "chars": 26218
+ },
+ {
+  "slug": "10-1017-s1537592726106252-Response-to-Gary-Uzonyi-",
+  "title": "Response to Gary Uzonyi’s Review of Proving International Crimes",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106252",
+  "chars": 5542
+ },
+ {
+  "slug": "10-1017-s1537592726105039-The-Peace-Formula-Voice-",
+  "title": "The Peace Formula: Voice, Work and Warranties, Not Violence. By Dominic Rohner. Cambridge: Cambridge University Press, 2024. 236p.",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726105039",
+  "chars": 17475
+ },
+ {
+  "slug": "10-1017-s1537592726105052-Response-to-Elliot-Dolan",
+  "title": "Response to Elliot Dolan-Evans’ Review of The Peace Formula: Voice, Work and Warranties, Not Violence.",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726105052",
+  "chars": 5844
+ },
+ {
+  "slug": "10-1017-s153759272610615x-Peace-and-the-Politics-o",
+  "title": "Peace and the Politics of Memory",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s153759272610615x",
+  "chars": 7501
+ },
+ {
+  "slug": "10-1017-s1537592726106215-Peace-and-the-Politics-o",
+  "title": "Peace and the Politics of Memory",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106215",
+  "chars": 9063
+ },
+ {
+  "slug": "10-1017-s1537592726106240-State-Committed-Mass-Atr",
+  "title": "State-Committed Mass Atrocities in Civil Wars: When … And Why? By Gary Uzonyi. Boulder, CO: Lynne Rienner Publishers, 2026. 169p.",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106240",
+  "chars": 11240
+ },
+ {
+  "slug": "10-1017-s1537592725103216-PPS-volume-24-issue-4-Co",
+  "title": "PPS volume 24 issue 4 Cover and Front matter",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592725103216",
+  "chars": 28676
+ },
+ {
+  "slug": "10-1017-s1537592726105064-Response-to-Dominic-Rohn",
+  "title": "Response to Dominic Rohner’s Review of Making War Safe for Capitalism: The World Bank, IMF, and The Conflict in Ukraine.",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726105064",
+  "chars": 6912
+ },
+ {
+  "slug": "10-1017-s1537592726106197-Redefining-Reparations-W",
+  "title": "Redefining Reparations: Wassenaar 1952 and the Global Politics of Repair",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106197",
+  "chars": 7941
+ },
+ {
+  "slug": "10-1017-s1537592726106148-Peace-and-the-Politics-o",
+  "title": "Peace and the Politics of Memory - Peace and the Politics of Memory. By Johanna Mannergren, Annika Björkdahl, Susanne Buckley-Zistel, Stefanie Kappler and Timothy Williams. Manchester: Manchester University Press, 2024. 241p.",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106148",
+  "chars": 7360
+ },
+ {
+  "slug": "10-1017-s1537592726106161-Peace-and-the-Politics-o",
+  "title": "Peace and the Politics of Memory",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106161",
+  "chars": 7035
+ },
+ {
+  "slug": "10-1017-s1537592726107129-Review-Index",
+  "title": "Review Index",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726107129",
+  "chars": 3825
+ },
+ {
+  "slug": "10-1017-s0020818326101519-The-Dependence-Dilemma-E",
+  "title": "The Dependence Dilemma: Engagement, Vulnerability, and the Politics of Derisking",
+  "journal": "International Organization",
+  "doi": "10.1017/s0020818326101519",
+  "chars": 107325
+ },
+ {
+  "slug": "10-1017-s0020818325100933-INO-volume-80-issue-4-Co",
+  "title": "INO volume 80 issue 4 Cover and Front matter",
+  "journal": "International Organization",
+  "doi": "10.1017/s0020818325100933",
+  "chars": 5694
+ },
+ {
+  "slug": "10-1017-s0020818325100945-INO-volume-80-issue-4-Co",
+  "title": "INO volume 80 issue 4 Cover and Back matter",
+  "journal": "International Organization",
+  "doi": "10.1017/s0020818325100945",
+  "chars": 12658
+ },
+ {
+  "slug": "10-1017-s0020818326101532-Territory-Without-Centra",
+  "title": "Territory Without Centralization: Conflicting Spatial Ideologies of the Shogunate, Domains, and Villages in Early Modern Japan",
+  "journal": "International Organization",
+  "doi": "10.1017/s0020818326101532",
+  "chars": 116027
+ },
+ {
+  "slug": "10-1007-s42001-026-00505-z-Impact-of-service-value-",
+  "title": "Impact of service value fluctuation on market share: a simulation study",
+  "journal": "Journal of Computational Social Science",
+  "doi": "10.1007/s42001-026-00505-z",
+  "chars": 49890
+ },
+ {
+  "slug": "10-1017-s0007123426101811-Merit-or-Whiteness-Traci",
+  "title": "Merit or Whiteness? Tracing Racial Bias in the Selection of Individual UN Human Rights Experts",
+  "journal": "British Journal of Political Science",
+  "doi": "10.1017/s0007123426101811",
+  "chars": 99370
+ },
+ {
+  "slug": "10-1017-pan-2026-10065-Uncertain-Performance-Ho",
+  "title": "Uncertain Performance: How to Quantify Uncertainty and Draw Test Sets When Evaluating Classifiers",
+  "journal": "Political Analysis",
+  "doi": "10.1017/pan.2026.10065",
+  "chars": 58744
+ },
+ {
+  "slug": "10-1108-intr-08-2025-1260-Leveraging-ChatGPT-as-a-",
+  "title": "Leveraging ChatGPT as a tool to self-manage psychological well-being: an affordance perspective",
+  "journal": "Internet Research",
+  "doi": "10.1108/intr-08-2025-1260",
+  "chars": 75128
+ },
+ {
+  "slug": "10-1017-s1537592726106689-How-Elite-Communication-",
+  "title": "How Elite Communication Shapes the Emerging Politics of AI Regulation",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106689",
+  "chars": 84187
+ },
+ {
+  "slug": "10-1017-s153759272610629x-Solidarity-in-Action-Evi",
+  "title": "Solidarity in Action: Evidence from the Gaza Student Encampments in Spring 2024",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s153759272610629x",
+  "chars": 107050
+ },
+ {
+  "slug": "10-1017-s1049096526102613-Introduction-Swimming-Ag",
+  "title": "Introduction: Swimming Against the Stream: James C. Scott and American Political Science",
+  "journal": "PS: Political Science & Politics",
+  "doi": "10.1017/s1049096526102613",
+  "chars": 9146
+ },
+ {
+  "slug": "10-1017-s1049096526102388-Teaching-James-C-Scott-s",
+  "title": "Teaching James C. Scott’s Hidden Transcripts to Advanced Undergraduates",
+  "journal": "PS: Political Science & Politics",
+  "doi": "10.1017/s1049096526102388",
+  "chars": 30031
+ },
+ {
+  "slug": "10-1017-s1049096526102510-Critical-Hermeneutics-Sh",
+  "title": "Critical Hermeneutics, Shared Standards, and Scott’s Contrarianism",
+  "journal": "PS: Political Science & Politics",
+  "doi": "10.1017/s1049096526102510",
+  "chars": 29414
+ },
+ {
+  "slug": "10-1017-s1049096526102455-Against-the-Grain-James-",
+  "title": "Against the Grain: James C. Scott and the Narrowing of American Political Science",
+  "journal": "PS: Political Science & Politics",
+  "doi": "10.1017/s1049096526102455",
+  "chars": 30375
+ },
+ {
+  "slug": "10-1017-s1049096526102297-Two-Cheers-for-Political",
+  "title": "Two Cheers for Political Science: A Scottian Approach to the Discipline",
+  "journal": "PS: Political Science & Politics",
+  "doi": "10.1017/s1049096526102297",
+  "chars": 29618
+ },
+ {
+  "slug": "10-1017-s1049096526102200-A-House-Divided-Agricult",
+  "title": "A House Divided: Agricultural Producers’ Attitudes Toward International Trade",
+  "journal": "PS: Political Science & Politics",
+  "doi": "10.1017/s1049096526102200",
+  "chars": 50692
+ },
+ {
+  "slug": "10-1017-psrm-2026-10148-City-representation-in-W",
+  "title": "City representation in Washington: determinants and responses",
+  "journal": "Political Science Research and Methods",
+  "doi": "10.1017/psrm.2026.10148",
+  "chars": 73522
+ },
+ {
+  "slug": "10-1017-psrm-2026-10145-A-sentiment-based-approa",
+  "title": "A sentiment-based approach to measuring multidimensional party positions using transformer",
+  "journal": "Political Science Research and Methods",
+  "doi": "10.1017/psrm.2026.10145",
+  "chars": 66076
+ },
+ {
+  "slug": "10-1017-s000305542610224x-The-Limit-of-Nature-Thuc",
+  "title": "The Limit of Nature: Thucydides and the Politics of Theory",
+  "journal": "American Political Science Review",
+  "doi": "10.1017/s000305542610224x",
+  "chars": 96442
+ },
+ {
+  "slug": "10-1017-s1537592726106458-Critical-Intersectionali",
+  "title": "Critical Intersectionality: Toward Transformative Policy Analysis, Not Just Another Form of “Academic Bullshit”",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106458",
+  "chars": 86882
+ },
+ {
+  "slug": "10-1017-s1537592726106446-The-Erosion-of-Academic-",
+  "title": "The Erosion of Academic Freedom in the United States in the Early Twenty-First Century: A State- and Movements-Based Analysis",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106446",
+  "chars": 109980
+ },
+ {
+  "slug": "10-1007-s42001-026-00503-1-Reproduction-of-the-pric",
+  "title": "Reproduction of the price dynamics during interventions in the foreign exchange market based on an extended dealer model",
+  "journal": "Journal of Computational Social Science",
+  "doi": "10.1007/s42001-026-00503-1",
+  "chars": 47023
+ },
+ {
+  "slug": "10-1108-intr-03-2026-0557-Actualizing-the-external",
+  "title": "Actualizing the external enablement of generative artificial intelligence: evidence from software new ventures",
+  "journal": "Internet Research",
+  "doi": "10.1108/intr-03-2026-0557",
+  "chars": 74917
+ },
+ {
+  "slug": "10-1108-intr-11-2025-1954-Won-t-somebody-please-th",
+  "title": "Won’t somebody please think of practitioners? Understanding practitioner engagement with academic information systems research",
+  "journal": "Internet Research",
+  "doi": "10.1108/intr-11-2025-1954",
+  "chars": 74149
+ },
+ {
+  "slug": "10-5964-jspp-19671-A-motivational-analysis-",
+  "title": "A motivational analysis of perceived legitimacy of mafias",
+  "journal": "Journal of Social and Political Psychology",
+  "doi": "10.5964/jspp.19671",
+  "chars": 43545
+ },
+ {
+  "slug": "10-1007-s42001-026-00506-y-Analyzing-the-distributi",
+  "title": "Analyzing the distributions of influential and susceptible members in a multi-agent model of text-based online communities",
+  "journal": "Journal of Computational Social Science",
+  "doi": "10.1007/s42001-026-00506-y",
+  "chars": 55125
+ },
+ {
+  "slug": "10-1017-psrm-2026-10124-Trade-liberalization-and",
+  "title": "Trade liberalization and the welfare state: how subnational geographies shape compensation",
+  "journal": "Political Science Research and Methods",
+  "doi": "10.1017/psrm.2026.10124",
+  "chars": 71355
+ },
+ {
+  "slug": "10-1017-psrm-2026-10140-Democratic-hypocrisy-sup",
+  "title": "Democratic hypocrisy: support for undemocratic responses to protest in Germany",
+  "journal": "Political Science Research and Methods",
+  "doi": "10.1017/psrm.2026.10140",
+  "chars": 36572
+ },
+ {
+  "slug": "10-1017-psrm-2026-10141-Optimal-party-strategies",
+  "title": "Optimal party strategies on niche issues: a computational approach to multiparty competition for position and salience",
+  "journal": "Political Science Research and Methods",
+  "doi": "10.1017/psrm.2026.10141",
+  "chars": 90407
+ },
+ {
+  "slug": "10-1017-psrm-2026-10134-Comparing-belief-certain",
+  "title": "Comparing belief certainty formats in the measurement of political knowledge",
+  "journal": "Political Science Research and Methods",
+  "doi": "10.1017/psrm.2026.10134",
+  "chars": 33432
+ },
+ {
+  "slug": "10-1017-s1537592726106641-Dead-Men-s-Shoes-Diversi",
+  "title": "Dead Men’s Shoes: Diversity, Distributive Justice, and Job Security",
+  "journal": "Perspectives on Politics",
+  "doi": "10.1017/s1537592726106641",
+  "chars": 72959
+ }
 ]

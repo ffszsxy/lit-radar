@@ -1,0 +1,56 @@
+{
+  "doi": "10.1017/s0003055426102226",
+  "read_at": "2026-12-01",
+  "depth": "全文精读",
+  "sections": [
+    {
+      "no": "01",
+      "title": "标题与摘要",
+      "text": "研究对象：选民为何反对高密度住房开发。既有主流解释归为房主经济自利（homevoter，维护房价）与超本地的邻避主义（NIMBY）；本文提出第三条互补解释——社会取向（sociotropic）的审美判断：选民依据政策会让建成环境“看起来怎么样”来表达偏好，并把这种审美标准施加到自家街区之外的社区。\n\n主要发现：选择住在密集街区的人本身偏好密度，故密集区房主对本地与别处的密集开发都更支持；选民对“在已密集、相互适配的街区”内的高层开发更支持；对高楼的真实审美反感广泛存在并因果性地影响支持度，且这种审美判断被社会取向地执行——在遥远街区也拒绝“难看/不协调”的建筑。"
+    },
+    {
+      "no": "02",
+      "title": "引言：背景、动机与目标",
+      "text": "背景：住房短缺是美国首要民生关切之一，住房成本是家庭最大财务负担；高房价很大程度上源于地方与州层面对新增住房供给、尤其高密度开发的限制，导致房价翻倍、居住隔离加剧、经济机会受限。政客支持限建，部分是因为选民要求限制。\n\n动机：既有研究把反对开发归因于两类房主/租客心态——维护房产价值的自利（homevoter）与对施工扰民、学校街道拥挤、新居民背景等超本地隐患的邻避担忧。但近期研究发现房主与租客态度差异很小甚至符号相反，说明这两类解释并不完整。\n\n目标：提出并检验社会取向审美判断理论，给出其独特的可检验推论，并对照既有自利与邻避解释评估审美因素相对重要性，为缓解住房短缺提供新的政策视角。"
+    },
+    {
+      "no": "03",
+      "title": "理论综述",
+      "text": "第一，自利与邻避脉络：homevoter 假说认为房主为保值增值而反对新增供给（Fischel 2001；Einstein, Glick & Palmer 2019）；NIMBY 关注施工、拥挤、排挤与新居民背景（Trounstine 2020）。本文不否认这两条机制，但指出其解释力有限。\n\n第二，审美同质性脉络：消费者行为研究显示购房者为风格、体量、高度相近的街区支付溢价；1936 年 FHA 承保手册即以“与邻里房屋视觉协调、物业间和谐关系”作为估值标准。审美同质性偏好会使选民反对在缺乏同类高楼的街区（如独栋住宅区）建高层公寓。\n\n第三，社会取向投票脉络：政治行为研究长期区分自利与社会取向（集体福祉）判断，选民常以集体结果而非个人损益奖惩政客（Citrin & Green 1990；Kinder & Kiewiet 1981）。本文把这一区分引入住房审美判断：审美标准同样被施加到与自己无关的街区。\n\n第四，地理筛选脉络：偏好与居住位置相互选择——选择住入密集街区的人带有密度审美偏好，这会在截面数据上制造“密集区居民更支持密度”的关联，需与情境适配效应区分。"
+    },
+    {
+      "no": "04",
+      "title": "研究问题",
+      "text": "RQ1　在自利与邻避之外，审美判断在多大程度上因果性地影响选民对密集开发的支持度？\n\nRQ2　选民对开发的支持，是否随拟建地点既有密度与“风格适配”程度变化？同一街区居民是否也更支持适配型开发？\n\nRQ3　对高楼的审美反感是真实偏好，还是自利或其他诉求的掩饰？这种审美标准是否被社会取向地执行到自家街区之外？\n\nRQ4　选择住在密集街区的居民，其审美偏好与居住位置的筛选关系，如何解释密集区出现的 YIMBY 倾向？"
+    },
+    {
+      "no": "05",
+      "title": "研究设计",
+      "text": "设计类型：三轮预注册在线调查（Prolific），结合描述性分析与多个实验 vignette；全部经 IRB 批准并预注册（OSF: b4gfc、67eua），知情同意、无欺骗。\n\n样本：第一轮 2025 年夏 N=5,999；第二轮 2025 年夏 N=12,595（含随机视频处理）；第三轮 2026 年初 N=5,064。样本略偏教育程度与民主党倾向，但总体多样、近似美国成年人口代表性。\n\n测量与随机化：先做注意力检查与人口学问题，再询问对新增开发的支持；政策适用情境随机化为“城市主干道与商业区”“像你家这样的街区、含你家街区”“每个住宅街区、含独栋住宅区”等；并区分业主/租客、居住距主干道远近。实验 vignette 操纵建筑高度、风格适配与类型（住宅 vs. 办公楼）。\n\n分析：跨方法比较审美、自利、邻避各机制与支持度的关联；用实验操纵分离“审美适配”“内在审美反感”“地理筛选”三类机制，并做操纵检查。复现数据存入 Harvard Dataverse（Broockman, Elmendorf & Kalla 2026b）。"
+    },
+    {
+      "no": "06",
+      "title": "主要发现",
+      "text": "发现一（地理筛选与密度偏好）：住在最密集街区的受访者对本地及别处密集开发都最支持；自称住在主干道或商业区沿线者，更少同意“高楼较少的城市更好看”，即密集居住与密度审美偏好相伴。\n\n发现二（情境适配效应）：无论业主租客、无论自己住哪类街区，选民对“在已密集、相互适配的街区”内的高层开发支持度更高；在独栋住宅区插入与周边不协调的高楼，会被广泛惩罚。\n\n发现三（真实的审美反感，非自利掩饰）：把拟建住宅换成办公楼后，对高楼的反对依然稳固，说明对高层建筑的审美反感是真实存在的态度，而非单纯自利或担忧新居民的托词。\n\n发现四（社会取向地执行审美标准）：选民在与自己无关的遥远街区也拒绝“难看/不协调”的建筑；审美判断压过了常规的经济自利与超本地邻避考量，常成为投票时最易提取的判断线索。"
+    },
+    {
+      "no": "07",
+      "title": "结论与讨论",
+      "text": "核心论断：对许多选民而言，面对开发项目时最先问的往往不是“这对我的钱包有何影响”“谁会搬进我街区”，而是“这会看起来怎么样”。社会取向审美偏好尤其在跨街区的城市/全州层面分区政策（商业走廊上提容积率、独栋区增建附属住宅单元）中起作用，也解释了由不代表相关街区的议员或选民表决的土地利用决策。\n\n解释力：该理论可串联文献中的若干谜题——密集区房主的 YIMBY 倾向、对既有密度的敏感、房主身份常不预测反对、美观的保障房能提升后续保障房资助支持、公众听证中审美诉求频繁出现；反开发联盟也常战略性借用历史保护等审美旗号以扩大 coalition。\n\n边界：因果机制难以直接确证（审美直接作用 vs. 经由对其他项目属性的推断；审美适配 vs. 基础设施担忧）；单一研究未能定论各机制权重；在线样本略偏教育与党派。"
+    },
+    {
+      "no": "08",
+      "title": "重要参考文献",
+      "list": [
+        "Einstein, K. L., Glick, D. M., & Palmer, M. (2019). Neighborhood Defenders: Participatory Politics and America’s Housing Crisis. Cambridge University Press.",
+        "Fischel, W. A. (2001). The Homevoter Hypothesis: How Home Values Influence Local Government Taxation, School Finance, and Land-Use Policies. Harvard University Press.",
+        "Citrin, J., & Green, D. P. (1990). The Self-Interest Motive in American Public Opinion. Research in Micropolitics, Vol. 3, 1–28.",
+        "Broockman, D. E., Elmendorf, C. S., & Kalla, J. L. (2026a). The Symbolic Politics of Housing. American Political Science Review.",
+        "Elmendorf, C. S., Nall, C., & Oklobdzija, S. (2024). What State Housing Policies Do Voters Want? Evidence from a Platform-Choice Experiment. Journal of Political Institutions and Political Economy, 5(1), 117–152.",
+        "Carlino, G. A., & Saiz, A. (2019). Beautiful City: Leisure Amenities and Urban Growth. Journal of Regional Science, 59(3), 369–408.",
+        "Federal Housing Administration. (1936). Underwriting and Valuation Procedure Under Title II of the National Housing Act. U.S. Government Printing Office.",
+        "Broockman, D. E., Elmendorf, C. S., & Kalla, J. L. (2026b). Replication Data for: How Sociotropic Aesthetic Judgments Drive Opposition to Dense Housing Development. Harvard Dataverse."
+      ]
+    }
+  ]
+}

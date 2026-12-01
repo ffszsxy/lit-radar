@@ -849,5 +849,225 @@
         ]
       }
     ]
+  },
+  "10.1017/s0003055426102238": {
+    "read_at": "2026-12-01",
+    "depth": "全文精读",
+    "sections": [
+      {
+        "no": "01",
+        "title": "标题与摘要",
+        "text": "研究对象：当政客不是在估计聚合民意，而是在面对具体的个体选民时，他们以往在民意感知中反复出现的三类认知偏差是否仍然存在——保守倾向偏差（高估选民偏保守）、特权偏差（对特权背景选民判断更准）、投射偏差（高估选民与自己观点一致）。\n\n主要发现：在对个体选民做推断时，保守偏差与特权偏差基本消失；但投射偏差依然存在，而且当政客本人与所面对选民的画像越相似时，投射造成的判断误差被进一步放大，政策议题上尤为明显。"
+      },
+      {
+        "no": "02",
+        "title": "引言：背景、动机与目标",
+        "text": "背景：过去六十年、四十多项研究一致发现，政客对选民偏好的感知总体与现实正相关，但个体层面存在明显感知误差，其中最常见的是保守偏差、特权偏差与投射偏差。这些第二层级信念（对他人信念的信念）对选举问责理论和代议规范理论都构成挑战：问责理论假设政客有强动机掌握选民偏好，规范代议理论则假定实质性代表需要政客具备良好的认知与沟通。\n\n动机：既有研究无一例外都让政客对聚合民意（选区整体、本党选民或公众）做数值估计，外部效度存疑。现实中政客高度依赖与个体选民面对面接触得来的信息，并据此判断个体动机与诉求；面向个体的推断任务与形成集体民意判断并不相同，却常被忽视。\n\n目标：检验上述三类感知误差在政客思考具体个体选民（而非聚合选区）时是否仍然成立，并据此讨论对代议理论的含义。"
+      },
+      {
+        "no": "03",
+        "title": "理论综述",
+        "text": "文章沿三条已有研究脉络搭建分析。\n\n第一，精英感知准确性脉络：政客对民意的估计与真实民意之间的偏差，长期以地方公投、普查或民调为真值基准（Miller & Stokes 1963；Broockman & Skovron 2018；Erikson, Luttbeg & Holloway 1975；Walgrave, Soontjens & Sevenans 2022）。测量时政客被要求对群体层面的政策支持率或意识形态倾向给出数值。\n\n第二，三类偏差的既有证据：保守偏差指政客倾向把选民估得更保守；特权偏差指政客对教育、阶层等更特权背景的选民判断更准，与政治不平等、政策偏向富裕群体的讨论相连（Bartels 2016；Gilens & Page 2014；Hacker & Pierson 2010）；投射偏差又称自我中心偏差，即过度高估选民与自己观点一致，制造“虚假共识”，在瑞典议员、法国候选人、美国州级政客等样本中反复出现（Clausen, Holmberg & deHaven Smith 1983；Converse & Pierce 1986；Esaiasson & Holmberg 1996）。\n\n第三，代表性与社会位置脉络：政客本身并非选民的代表性样本，其阶层、职业背景系统性偏向特权群体（Carnes 2013），这为投射偏差和特权偏差提供了社会结构基础。"
+      },
+      {
+        "no": "04",
+        "title": "研究问题",
+        "text": "核心问题可归纳为三点：\n\nRQ1　当政客面对的是随机生成的个体选民画像、而非聚合选区时，是否仍存在保守倾向偏差（系统性高估选民偏保守）？\n\nRQ2　此情境下是否仍存在特权偏差（对特权背景选民判断更准确）？\n\nRQ3　投射偏差是否延续？若延续，政客本人与选民画像在社会属性、政策立场上的相似性，是否会调节投射误差的大小？"
+      },
+      {
+        "no": "05",
+        "title": "研究设计",
+        "text": "设计类型：面向精英的在线调查实验，以加拿大政客为样本。\n\n精英样本：1,411 名加拿大当选政客，在市镇人口规模、省份、地区、职务与性别等可观测特征上对全体政客总体具有代表性。每名政客完成三个不同随机生成的虚拟选民画像的判断任务，共得到 4,179 个选民感知判断。\n\n画像随机化：虚拟选民在年龄、性别、种族身份、移民身份、在本市居住年限、教育程度、住房状况、联邦政党归属等类别上随机组合。政客先判断该选民的左右意识形态自评（0–10 量表），再判断其在七项政策议题中随机抽取的一项上的态度（强烈不同意到强烈同意，另含“无意见”）；同时另问政客本人的意识形态与立场，供投射分析使用。\n\n真值基准：平行采集加拿大市政晴雨表（Canadian Municipal Barometer）2025 年全国代表性民调 6,333 名加拿大人，年龄、性别、教育、省份、语言配额抽样，题目措辞与画像类别一一对应。据此拟合多层模型，预测每一画像组合的真实意识形态与政策立场；模型纳入市镇层三项预测变量：2021 联邦选举政党支持率、（对数）市镇人口规模、（对数）人口密度，以控制市镇间基线差异。\n\n分析：把政客对画像的感知与模型预测的真实立场对比，分别估计保守偏差、特权偏差与投射偏差，并检验画像与政客本人属性是否一致时投射误差的差异。"
+      },
+      {
+        "no": "06",
+        "title": "主要发现",
+        "text": "发现一（保守偏差消失）：面向个体选民画像时，政客并未表现出系统性高估选民偏保守的倾向。\n\n发现二（特权偏差消失）：对特权背景与非特权背景选民的判断准确度不再出现明显落差。\n\n发现三（投射偏差延续且被相似性放大）：政客仍倾向把自身立场投射到选民身上；当画像在属性或政策立场上与政客本人一致时，投射造成的误差比不一致时更大。政策议题上的投射偏差强于意识形态自评任务。"
+      },
+      {
+        "no": "07",
+        "title": "结论与讨论",
+        "text": "核心论断：在政客与个体选民直接接触、依赖个体层面信息开展判断的工作环节中，他们比面对聚合民意时更少受保守高估和特权偏向的影响；最顽固的误差是投射，尤其是把自己的政策偏好外推给选民。\n\n含义：在依赖个体选民信息、缺少聚合民意来源的基层政府，代表质量可能更稳；高层官员同样频繁直接接触选民，且相对民调等间接信号更看重一对一接触，个体层面的感知渠道可能帮助形成更完整、更有层次的民意概念。这也为一个长期落差提供了潜在解释：文献记录了聚合层面普遍的感知误差，但整体政策响应与公众偏好大体吻合——直接的个体接触渠道可能部分对冲了聚合判断中的偏差。\n\n边界：样本为加拿大政客，个体画像为虚拟情境；投射偏差在真实、有立场交锋的面对面互动中的强度，仍需后续研究检验。"
+      },
+      {
+        "no": "08",
+        "title": "重要参考文献",
+        "list": [
+          "Broockman, D. E., & Skovron, C. (2018). Bias in Perceptions of Public Opinion among Political Elites. American Political Science Review, 112(3), 542–563.",
+          "Converse, P. E., & Pierce, R. (1986). Political Representation in France. Cambridge, MA: Harvard University Press.",
+          "Carnes, N. (2013). White-Collar Government: The Hidden Role of Class in Economic Policy Making. Chicago: University of Chicago Press.",
+          "Bartels, L. M. (2016). Unequal Democracy: The Political Economy of the New Gilded Age (2nd ed.). Princeton, NJ: Princeton University Press.",
+          "Clausen, A. R., Holmberg, S., & deHaven Smith, L. (1983). Contextual Factors in the Accuracy of Leader Perceptions of Constituents’ Views. The Journal of Politics, 45(2), 449–472.",
+          "Belchior, A. M. (2014). Explaining MPs’ Perceptions of Voters’ Positions in a Party-Mediated Representation System. Party Politics, 20(3), 403–415.",
+          "Adams, J., Clark, M., Ezrow, L., & Glasgow, G. (2004). Understanding Change and Stability in Party Ideologies: Do Parties Respond to Public Opinion or to Past Election Results? British Journal of Political Science, 34(4), 589–610.",
+          "Bursztyn, L., & Yang, D. Y. (2022). Misperceptions about Others. Annual Review of Economics, 14, 425–452."
+        ]
+      }
+    ]
+  },
+  "10.1007/s11109-026-10223-x": {
+    "read_at": "2026-12-01",
+    "depth": "全文精读",
+    "sections": [
+      {
+        "no": "01",
+        "title": "标题与摘要",
+        "text": "研究对象：威权体制下，选举被推迟（election postponement）如何影响选民的投票意愿。既有观点认为威权政府对选举的操纵会使选民失去效能感、走向去动员；本文检验相反的机制——推迟是否向民众释放政权虚弱信号、抬高选举竞争性，从而同时动员政府支持者与反对派支持者。\n\n主要发现：以 2021 年香港选民为样本的调查实验显示，任何关于选举推迟的提醒信息都提高了投票意愿，且效应不因信息框架不同而消失；框架与受试者党派倾向一致时效应更大，但跨党派组的处理效应差异不显著。"
+      },
+      {
+        "no": "02",
+        "title": "引言：背景、动机与目标",
+        "text": "背景：不少威权政府会推迟选举，但并非都能从择时操纵中获益。文中列举台湾 1978 立法会选举推迟、印度 1975 紧急状态暂停大选后 1977 年国大党败选、泰国 2014 政变后反复推迟大选至 2019 年等正反案例，说明推迟选举的选举后果并不确定。\n\n动机：关于威权选举的研究多关注投票操纵、舞弊如何使选民去动员，对选举日程被人为改动这一操纵形式及其选民后果研究不足。作者在自采数据中发现，二战后超过五分之四的“选举型威权”至少曾打断过一次既定选举日程。\n\n目标：识别选举推迟对投票 turnout 的因果影响，区分不同叙事框架与党派倾向的异质性，并讨论其对威权稳定性的含义。"
+      },
+      {
+        "no": "03",
+        "title": "理论综述",
+        "text": "第一，投票效能与竞争性脉络：选民在认为自己的票更有分量时更愿投票（Geys 2006；Eichhorn & Linhart 2021；Montgomery & Seo 2022）。选举竞争性越强，投票回报预期越高。\n\n第二，威权去动员脉络：既有研究指出政府操纵选举会降低选民效能感、压制 turnout（Bahry & Silver 1990；McCann & Domínguez 1998；Frantz 2018）。本文据此对话，但提出相反的信号机制。\n\n第三，框架与党派动机推理脉络：民众更易被与其党派立场一致的媒体叙事影响（Peisakhin & Rozenas 2018；Enikolopov, Petrova & Zhuravskaya 2011；Bolsen, Druckman & Cook 2014）；框架理论（Chong & Druckman 2007）为区分中性信息与党派化叙事提供了分析工具。\n\n第四，威权选举观：作者强调威权选举是政府可选择是否、何时举行的“事件”，而非自运行制度（Fearon 2011）。"
+      },
+      {
+        "no": "04",
+        "title": "研究问题",
+        "text": "RQ1　选举推迟的提醒信息是否提高选民的投票意愿？这一效应在不同叙事框架下是否稳健？\n\nRQ2　不同框架（中性、宣传、竞选、威吓）对投票意愿的拉动幅度有何差异？\n\nRQ3　政府支持者、无党派选民、反对派支持者在各框架下的反应是否不同？其动员机制（安全感/容易度 vs. 己方胜算）是否有别？"
+      },
+      {
+        "no": "05",
+        "title": "研究设计",
+        "text": "设计类型：在线调查实验，田野地点为香港，2021 年 6 月 28 日至 7 月 29 日由调研商 Dynata 招募；1,643 人报名，1,548 人完成并进入样本，按年龄、性别、教育、收入、地区配额近似代表性。\n\n处理与随机化：受试者随机分入五组——对照组（313，无处理）；中性组（312，阅读政府记者会平实描述）；宣传框架组（308，以疫情担忧叙事包装推迟）；竞选框架组（309，把推迟解读为政府畏惧败选）；威吓框架组（306，推迟伴随反对派人物被高调拘捕、北京拟改组香港选举制度）。处理文本取自不同倾向的本地主流媒体，仅做最小改动。\n\n结果变量：处理后询问“你是否会参加下次立法会选举”，回答“很可能”编码为可能选民；稳健性检验也使用较弱的投票意愿口径。\n\n协变量：性别、年龄、教育、海外居留、就业、阶层、政府满意度、党派阵营倾向、过往投票、同伴政治参与、外部政治效能。\n\n识别：先做各组投票意愿比例的基线比较；再拟合二元 logistic 回归控制前置协变量，估计各框架的处理效应，并按阵营做异质性分析。场景本身是“最不利情境”：候选人被取消资格、亲政府候选人胜选几已预定、环境对反对派不利，实际选举 turnout 仅 30.2%，在此情境下检出效应更有说服力。"
+      },
+      {
+        "no": "06",
+        "title": "主要发现",
+        "text": "发现一（推迟信息总体动员投票）：对照组可能选民比例最低（15%），四种处理均更高；控制协变量后，中性框架预测投票概率 +5pp（90% 水平显著），宣传 +6pp，竞选 +8pp，威吓 +7pp。\n\n发现二（框架与党派一致时效应更大，但跨组差异不显著）：宣传、威吓框架更多动员政府支持者，竞选框架更多动员反对派支持者，且是唯一动员无党派选民的框架；但各框架处理效应在政府支持者、无党派、反对派之间的差异统计上不显著。推迟主要动员有党派倾向者，对无党派者动员有限。\n\n发现三（两类机制不同）：政府支持者在觉得投票更安全、更容易时更愿投票；反对派支持者则在认为己方阵营有机会赢得更多席位时更愿投票。"
+      },
+      {
+        "no": "07",
+        "title": "结论与讨论",
+        "text": "核心论断：在信息匮乏的威权环境中，选举日程被打乱是少见的、可见且直白的公共信号；民众据此判断政权处境与选举竞争性，双方支持者都因各自理由被动员。推迟选举可能同时抬升亲政府与反政府票，未必给政府带来净收益。\n\n含义：威权选举应作为“事件”而非自运行制度看待——是否选举、何时选举掌握在政府裁量中；民众会对这种择时操纵做出策略性调整。审查与宣传造成的信息贫乏环境，使少量公开信息就可能协调反对派投票、制造选举不确定性。\n\n边界：单地、单一时点的在线调查实验，结果变量为投票意愿而非真实投票行为；样本配额近似代表性而非严格概率抽样。"
+      },
+      {
+        "no": "08",
+        "title": "重要参考文献",
+        "list": [
+          "Adida, C., Gottlieb, J., Kramon, E., & McClendon, G. (2020). When Does Information Influence Voters? The Joint Importance of Salience and Coordination. Comparative Political Studies, 53(6), 851–891.",
+          "Bahry, D., & Silver, B. D. (1990). Soviet Citizen Participation on the Eve of Democratization. American Political Science Review, 84(3), 821–847.",
+          "Bolsen, T., Druckman, J. N., & Cook, F. L. (2014). The Influence of Partisan Motivated Reasoning on Public Opinion. Political Behavior, 36(2), 235–262.",
+          "Chong, D., & Druckman, J. N. (2007). Framing Theory. Annual Review of Political Science, 10, 103–126.",
+          "Eichhorn, K., & Linhart, E. (2021). Estimating the Effect of Competitiveness on Turnout across Regime Types. Political Studies, 69(3), 602–622.",
+          "Cantoni, D., Yang, D. Y., Yuchtman, N., & Zhang, Y. J. (2019). Protests as Strategic Games: Experimental Evidence from Hong Kong’s Antiauthoritarian Movement. The Quarterly Journal of Economics, 134(2), 1021–1077.",
+          "Enikolopov, R., Petrova, M., & Zhuravskaya, E. (2011). Media and Political Persuasion: Evidence from Russia. American Economic Review, 101(7), 3253–3285.",
+          "Fearon, J. D. (2011). Self-Enforcing Democracy?（威权选举作为政府裁量事件的论述）."
+        ]
+      }
+    ]
+  },
+  "10.1017/pan.2026.10072": {
+    "read_at": "2026-12-01",
+    "depth": "全文精读",
+    "sections": [
+      {
+        "no": "01",
+        "title": "标题与摘要",
+        "text": "研究对象：政治学者越来越多地用推土机距离（EMD / Wasserstein 距离）衡量两组偏好分布的相似度。本文指出，经验 EMD 因经验概率测度的抽样变异而存在系统性向上（正）偏差，这一问题常被忽视，在高维或稀疏场景（如 conjoint 实验的画像分布）尤为严重；并论证标准 bootstrap 置信区间并不能纠正该偏差，进而提出一套基于置换（permutation）的零校准框架用于更稳健的假设检验。\n\n主要发现：bootstrap 是从已含噪声的经验分配中重抽样，只会复制有限样本基线、无法恢复真实总体距离；置换校准作为非参数方法，不依赖方向或分布形状假设，能在零假设下校准有限样本噪声、稀疏支撑与设计结构带来的向上偏差。四组蒙特卡洛模拟验证了该框架的可用性，方法可推广到共同度量空间上任意两概率分布的经验比较。"
+      },
+      {
+        "no": "02",
+        "title": "引言：背景、动机与目标",
+        "text": "背景：评估民众与精英（或不同群体）偏好的一致性与分布异同，是政治科学长期关注的问题；偏好分布的趋同与分化是冲突与合作的基础。传统做法比较均值、比较累积分布函数重叠度，或用 Bhattacharyya 系数比较 PDF，但这些方法会丢弃分布形状与位置信息、需要任意的分箱量化决策，也难以自然扩展到一维以上。\n\n动机：EMD 被引入政治科学用于比较偏好分布（Lupu, Selios & Warner 2017），能在画像之间纳入距离信息，但既有应用多是大样本、低维度，恰好缓解了有限样本失真；随着用例拓宽到高维、稀疏结构，向上偏差的风险被掩盖。\n\n目标：刻画经验 EMD 向上偏差的来源与加重条件，说明为何 bootstrap 不能作为纠正手段，并提出可实现、非参数的置换零校准方法，给出模拟证据与适用边界。"
+      },
+      {
+        "no": "03",
+        "title": "理论综述",
+        "text": "第一，偏好一致性测度脉络：从均值差、CDF 重叠（Golder & Stramski 2010）到 Bhattacharyya 系数（Bhattacharyya 1946），传统方法在多维与形状信息上存在局限；EMD 作为最优传输测度，能把支撑点之间的地面距离纳入比较（Kantorovich 1960；Panaretos & Zemel 2019）。\n\n第二，有限样本统计推断脉络：bootstrap 作为非参数推断工具（Mooney & Duval 1993）被广泛用于聚类、多维量表等场景，但重抽样继承的是含噪经验分布；Wasserstein 经验估计的收敛误差随维度上升而恶化（Fournier & Guillin 2015）。\n\n第三，conjoint 实验脉络：多维偏好常由因素设计、尤其是 conjoint 实验测量（Hainmueller, Hopkins & Yamamoto 2014；Bansak et al. 2021），其画像组合空间随属性与水平数快速膨胀，形成稀疏数据结构，正是 EMD 向上偏差被放大的典型场景。"
+      },
+      {
+        "no": "04",
+        "title": "研究问题",
+        "text": "RQ1　经验 EMD 的向上偏差来自何处？在样本量、维度、稀疏程度等什么条件下被放大？\n\nRQ2　标准 bootstrap 不确定性区间能否作为对经验 EMD 向上偏差的纠正？为什么？\n\nRQ3　能否在不施加方向、分布连续性或形状假设的前提下，建立一套零校准框架来判断观测到的经验距离是否超出有限样本噪声所能解释的范围？该框架在 W1、W2 及不同数据结构上的适用性如何？"
+      },
+      {
+        "no": "05",
+        "title": "研究设计",
+        "text": "设计类型：方法学论文，以蒙特卡洛模拟为主、conjoint 画像分布为示例，不依赖真实调查样本。\n\n偏差来源分析：区分经验测度抽样变异造成的有限样本向上偏差；讨论样本量不对称（基线样本 N 与比较组 M 不等）限制基线作为精确零校准的能力；刻画从低维连续数据转向稀疏结构时偏差如何加重。\n\n稀疏性示例：标准 conjoint 设计含 A 个属性、属性 a 有 La 个水平，支撑空间规模 K=∏La；例如 6 个属性、各 3 水平时 K=729，目标经验分布需在数百至上千类别间分配概率质量，形成大量空格或弱支撑格。\n\n校准框架：基于置换标签生成零假设分布，把该分布作为基础推断对象，用以映射并校准固有有限样本向上偏差；属非参数方法，不要求连续性等刚性假设。框架同时适用于 W1 与 W2 距离。\n\n验证：通过四组蒙特卡洛模拟检验框架在不同样本量、维度与稀疏度下的表现；模拟代码与数据存入 Harvard Dataverse（Hung 2026，DOI:10.7910/DVN/ZF60N9）。"
+      },
+      {
+        "no": "06",
+        "title": "主要发现",
+        "text": "发现一（向上偏差随维度与稀疏性加重）：经验 EMD 在高维、稀疏支撑下的有限样本失真比低维大样本情形更严重；conjoint 画像分布是偏差放大的典型结构。\n\n发现二（bootstrap 不能纠正偏差）：bootstrap 从已含噪声的经验分配重抽样，倾向复制有限样本基线而非恢复总体真实距离，因此其不确定性区间不能当作对向上偏差的修正。\n\n发现三（置换校准有效且假设更弱）：置换零校准在无需方向或分布形状假设的前提下，可判断观测距离是否超出零假设下有限样本噪声、稀疏支撑与设计结构所能解释的范围；相对需要连续性等刚性假设的替代估计量，更贴合政治科学数据的实际条件。"
+      },
+      {
+        "no": "07",
+        "title": "结论与讨论",
+        "text": "核心论断：最优传输借助支撑点间的几何差异比较分布，经验收敛在高维空间恶化，因此使用 EMD 时需额外谨慎；即便用例恰为低维大样本、偏差较小，承认并处理该偏差也会增强结论稳健性。随着 EMD 被推广到更多数据结构，这类有限样本失真对政治科学研究会越来越重要。\n\n推广：正偏差问题不限于 EMD，所提校准逻辑可用于为任何“原始量级易被过度解读”的统计量建立有限样本零参照；方法也不限于偏好分布，凡共同度量空间上两概率分布、且支撑点间地面距离有实质意义的经验比较均可使用。\n\n概念定位：与把置换仅当作提取 p 值的中间步骤不同，本文把置换分布视为基础推断对象，利用零假设下样本空间的完整几何轮廓，而不是压缩成单一局部阈值。\n\n边界：模拟覆盖的参数范围有限；框架以支撑点间距离具有实质意义为前提，距离定义不当会直接影响比较结果。"
+      },
+      {
+        "no": "08",
+        "title": "重要参考文献",
+        "list": [
+          "Lupu, N., Selios, L., & Warner, Z. (2017). A New Measure of Congruence: The Earth Mover’s Distance. Political Analysis, 25(1), 95–113.",
+          "Golder, M., & Stramski, J. (2010). Ideological Congruence and Electoral Institutions. American Journal of Political Science, 54(1), 90–106.",
+          "Hainmueller, J., Hopkins, D. J., & Yamamoto, T. (2014). Causal Inference in Conjoint Analysis: Understanding Multidimensional Choices Via Stated Preference Experiments. Political Analysis, 22(1), 1–30.",
+          "Bansak, K., Hainmueller, J., Hopkins, D. J., & Yamamoto, T. (2021). Conjoint Survey Experiments. In Advances in Experimental Political Science, Cambridge University Press.",
+          "Panaretos, V. M., & Zemel, Y. (2019). Statistical Aspects of Wasserstein Distances. Annual Review of Statistics and Its Application, 6, 405–431.",
+          "Mooney, C. Z., & Duval, R. D. (1993). Bootstrapping: A Nonparametric Approach to Statistical Inference. SAGE.",
+          "Bhattacharyya, A. (1946). On a Measure of Divergence between Two Multinomial Populations. Sankhyā, 7(4), 401–406.",
+          "Hung, B. (2026). Replication Data for: The Earth Moves, but So Does the Bias. Harvard Dataverse. https://doi.org/10.7910/DVN/ZF60N9."
+        ]
+      }
+    ]
+  },
+  "10.1017/s0003055426102226": {
+    "read_at": "2026-12-01",
+    "depth": "全文精读",
+    "sections": [
+      {
+        "no": "01",
+        "title": "标题与摘要",
+        "text": "研究对象：选民为何反对高密度住房开发。既有主流解释归为房主经济自利（homevoter，维护房价）与超本地的邻避主义（NIMBY）；本文提出第三条互补解释——社会取向（sociotropic）的审美判断：选民依据政策会让建成环境“看起来怎么样”来表达偏好，并把这种审美标准施加到自家街区之外的社区。\n\n主要发现：选择住在密集街区的人本身偏好密度，故密集区房主对本地与别处的密集开发都更支持；选民对“在已密集、相互适配的街区”内的高层开发更支持；对高楼的真实审美反感广泛存在并因果性地影响支持度，且这种审美判断被社会取向地执行——在遥远街区也拒绝“难看/不协调”的建筑。"
+      },
+      {
+        "no": "02",
+        "title": "引言：背景、动机与目标",
+        "text": "背景：住房短缺是美国首要民生关切之一，住房成本是家庭最大财务负担；高房价很大程度上源于地方与州层面对新增住房供给、尤其高密度开发的限制，导致房价翻倍、居住隔离加剧、经济机会受限。政客支持限建，部分是因为选民要求限制。\n\n动机：既有研究把反对开发归因于两类房主/租客心态——维护房产价值的自利（homevoter）与对施工扰民、学校街道拥挤、新居民背景等超本地隐患的邻避担忧。但近期研究发现房主与租客态度差异很小甚至符号相反，说明这两类解释并不完整。\n\n目标：提出并检验社会取向审美判断理论，给出其独特的可检验推论，并对照既有自利与邻避解释评估审美因素相对重要性，为缓解住房短缺提供新的政策视角。"
+      },
+      {
+        "no": "03",
+        "title": "理论综述",
+        "text": "第一，自利与邻避脉络：homevoter 假说认为房主为保值增值而反对新增供给（Fischel 2001；Einstein, Glick & Palmer 2019）；NIMBY 关注施工、拥挤、排挤与新居民背景（Trounstine 2020）。本文不否认这两条机制，但指出其解释力有限。\n\n第二，审美同质性脉络：消费者行为研究显示购房者为风格、体量、高度相近的街区支付溢价；1936 年 FHA 承保手册即以“与邻里房屋视觉协调、物业间和谐关系”作为估值标准。审美同质性偏好会使选民反对在缺乏同类高楼的街区（如独栋住宅区）建高层公寓。\n\n第三，社会取向投票脉络：政治行为研究长期区分自利与社会取向（集体福祉）判断，选民常以集体结果而非个人损益奖惩政客（Citrin & Green 1990；Kinder & Kiewiet 1981）。本文把这一区分引入住房审美判断：审美标准同样被施加到与自己无关的街区。\n\n第四，地理筛选脉络：偏好与居住位置相互选择——选择住入密集街区的人带有密度审美偏好，这会在截面数据上制造“密集区居民更支持密度”的关联，需与情境适配效应区分。"
+      },
+      {
+        "no": "04",
+        "title": "研究问题",
+        "text": "RQ1　在自利与邻避之外，审美判断在多大程度上因果性地影响选民对密集开发的支持度？\n\nRQ2　选民对开发的支持，是否随拟建地点既有密度与“风格适配”程度变化？同一街区居民是否也更支持适配型开发？\n\nRQ3　对高楼的审美反感是真实偏好，还是自利或其他诉求的掩饰？这种审美标准是否被社会取向地执行到自家街区之外？\n\nRQ4　选择住在密集街区的居民，其审美偏好与居住位置的筛选关系，如何解释密集区出现的 YIMBY 倾向？"
+      },
+      {
+        "no": "05",
+        "title": "研究设计",
+        "text": "设计类型：三轮预注册在线调查（Prolific），结合描述性分析与多个实验 vignette；全部经 IRB 批准并预注册（OSF: b4gfc、67eua），知情同意、无欺骗。\n\n样本：第一轮 2025 年夏 N=5,999；第二轮 2025 年夏 N=12,595（含随机视频处理）；第三轮 2026 年初 N=5,064。样本略偏教育程度与民主党倾向，但总体多样、近似美国成年人口代表性。\n\n测量与随机化：先做注意力检查与人口学问题，再询问对新增开发的支持；政策适用情境随机化为“城市主干道与商业区”“像你家这样的街区、含你家街区”“每个住宅街区、含独栋住宅区”等；并区分业主/租客、居住距主干道远近。实验 vignette 操纵建筑高度、风格适配与类型（住宅 vs. 办公楼）。\n\n分析：跨方法比较审美、自利、邻避各机制与支持度的关联；用实验操纵分离“审美适配”“内在审美反感”“地理筛选”三类机制，并做操纵检查。复现数据存入 Harvard Dataverse（Broockman, Elmendorf & Kalla 2026b）。"
+      },
+      {
+        "no": "06",
+        "title": "主要发现",
+        "text": "发现一（地理筛选与密度偏好）：住在最密集街区的受访者对本地及别处密集开发都最支持；自称住在主干道或商业区沿线者，更少同意“高楼较少的城市更好看”，即密集居住与密度审美偏好相伴。\n\n发现二（情境适配效应）：无论业主租客、无论自己住哪类街区，选民对“在已密集、相互适配的街区”内的高层开发支持度更高；在独栋住宅区插入与周边不协调的高楼，会被广泛惩罚。\n\n发现三（真实的审美反感，非自利掩饰）：把拟建住宅换成办公楼后，对高楼的反对依然稳固，说明对高层建筑的审美反感是真实存在的态度，而非单纯自利或担忧新居民的托词。\n\n发现四（社会取向地执行审美标准）：选民在与自己无关的遥远街区也拒绝“难看/不协调”的建筑；审美判断压过了常规的经济自利与超本地邻避考量，常成为投票时最易提取的判断线索。"
+      },
+      {
+        "no": "07",
+        "title": "结论与讨论",
+        "text": "核心论断：对许多选民而言，面对开发项目时最先问的往往不是“这对我的钱包有何影响”“谁会搬进我街区”，而是“这会看起来怎么样”。社会取向审美偏好尤其在跨街区的城市/全州层面分区政策（商业走廊上提容积率、独栋区增建附属住宅单元）中起作用，也解释了由不代表相关街区的议员或选民表决的土地利用决策。\n\n解释力：该理论可串联文献中的若干谜题——密集区房主的 YIMBY 倾向、对既有密度的敏感、房主身份常不预测反对、美观的保障房能提升后续保障房资助支持、公众听证中审美诉求频繁出现；反开发联盟也常战略性借用历史保护等审美旗号以扩大 coalition。\n\n边界：因果机制难以直接确证（审美直接作用 vs. 经由对其他项目属性的推断；审美适配 vs. 基础设施担忧）；单一研究未能定论各机制权重；在线样本略偏教育与党派。"
+      },
+      {
+        "no": "08",
+        "title": "重要参考文献",
+        "list": [
+          "Einstein, K. L., Glick, D. M., & Palmer, M. (2019). Neighborhood Defenders: Participatory Politics and America’s Housing Crisis. Cambridge University Press.",
+          "Fischel, W. A. (2001). The Homevoter Hypothesis: How Home Values Influence Local Government Taxation, School Finance, and Land-Use Policies. Harvard University Press.",
+          "Citrin, J., & Green, D. P. (1990). The Self-Interest Motive in American Public Opinion. Research in Micropolitics, Vol. 3, 1–28.",
+          "Broockman, D. E., Elmendorf, C. S., & Kalla, J. L. (2026a). The Symbolic Politics of Housing. American Political Science Review.",
+          "Elmendorf, C. S., Nall, C., & Oklobdzija, S. (2024). What State Housing Policies Do Voters Want? Evidence from a Platform-Choice Experiment. Journal of Political Institutions and Political Economy, 5(1), 117–152.",
+          "Carlino, G. A., & Saiz, A. (2019). Beautiful City: Leisure Amenities and Urban Growth. Journal of Regional Science, 59(3), 369–408.",
+          "Federal Housing Administration. (1936). Underwriting and Valuation Procedure Under Title II of the National Housing Act. U.S. Government Printing Office.",
+          "Broockman, D. E., Elmendorf, C. S., & Kalla, J. L. (2026b). Replication Data for: How Sociotropic Aesthetic Judgments Drive Opposition to Dense Housing Development. Harvard Dataverse."
+        ]
+      }
+    ]
   }
 }

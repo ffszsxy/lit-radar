@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-04 09:44",
-  "since": "2026-03-29",
-  "total": 2140,
-  "oa_count": 1384,
+  "generated_at": "2026-12-01 10:19",
+  "since": "2026-10-02",
+  "total": 790,
+  "oa_count": 542,
   "journal_count": 67,
   "quartile_method": "默认口径：按期刊近两年平均被引数（2yr_mean_citedness）在其主学科群内部排名换算档位（前25%=Q1），为候选刊内部相对位次，不是 JCR 官方分区。放入 quartiles_override.csv 可用官方分区覆盖。",
   "source": "OpenAlex (openalex.org)",
@@ -10,7 +10,7 @@
     {
       "title": "Political Communication",
       "quartile": "Q2",
-      "count": 45,
+      "count": 9,
       "clusters": [
         "polcomm"
       ]
@@ -18,7 +18,7 @@
     {
       "title": "The International Journal of Press/Politics",
       "quartile": "Q2",
-      "count": 29,
+      "count": 9,
       "clusters": [
         "polcomm"
       ]
@@ -26,7 +26,7 @@
     {
       "title": "Journal of Information Technology & Politics",
       "quartile": "Q4",
-      "count": 45,
+      "count": 17,
       "clusters": [
         "polcomm",
         "compol"
@@ -35,7 +35,7 @@
     {
       "title": "Journalism & Mass Communication Quarterly",
       "quartile": "Q4",
-      "count": 45,
+      "count": 15,
       "clusters": [
         "polcomm",
         "compcomm"
@@ -44,7 +44,7 @@
     {
       "title": "Mass Communication and Society",
       "quartile": "Q3",
-      "count": 45,
+      "count": 11,
       "clusters": [
         "polcomm"
       ]
@@ -52,7 +52,7 @@
     {
       "title": "Media, Culture & Society",
       "quartile": "Q3",
-      "count": 45,
+      "count": 16,
       "clusters": [
         "polcomm"
       ]
@@ -60,7 +60,7 @@
     {
       "title": "European Journal of Communication",
       "quartile": "Q4",
-      "count": 17,
+      "count": 11,
       "clusters": [
         "polcomm"
       ]
@@ -76,7 +76,7 @@
     {
       "title": "Digital Journalism",
       "quartile": "Q1",
-      "count": 45,
+      "count": 16,
       "clusters": [
         "polcomm",
         "compcomm"
@@ -85,7 +85,7 @@
     {
       "title": "Journalism Studies",
       "quartile": "Q3",
-      "count": 45,
+      "count": 26,
       "clusters": [
         "polcomm"
       ]
@@ -93,7 +93,7 @@
     {
       "title": "Communication Theory",
       "quartile": "Q1",
-      "count": 13,
+      "count": 5,
       "clusters": [
         "polcomm"
       ]
@@ -101,7 +101,7 @@
     {
       "title": "Journal of Communication",
       "quartile": "Q1",
-      "count": 18,
+      "count": 5,
       "clusters": [
         "polcomm",
         "compcomm"
@@ -118,7 +118,7 @@
     {
       "title": "Communication Research",
       "quartile": "Q2",
-      "count": 40,
+      "count": 10,
       "clusters": [
         "polcomm",
         "compcomm"
@@ -127,7 +127,7 @@
     {
       "title": "Communication Methods and Measures",
       "quartile": "Q2",
-      "count": 7,
+      "count": 2,
       "clusters": [
         "polcomm",
         "compcomm"
@@ -136,7 +136,7 @@
     {
       "title": "Science Communication",
       "quartile": "Q3",
-      "count": 35,
+      "count": 6,
       "clusters": [
         "polcomm"
       ]
@@ -144,7 +144,7 @@
     {
       "title": "Public Understanding of Science",
       "quartile": "Q3",
-      "count": 35,
+      "count": 6,
       "clusters": [
         "polcomm"
       ]
@@ -152,7 +152,7 @@
     {
       "title": "International Journal of Communication",
       "quartile": "Q4",
-      "count": 45,
+      "count": 20,
       "clusters": [
         "polcomm"
       ]
@@ -160,7 +160,7 @@
     {
       "title": "Public Relations Review",
       "quartile": "Q1",
-      "count": 45,
+      "count": 8,
       "clusters": [
         "polcomm"
       ]
@@ -168,7 +168,7 @@
     {
       "title": "Political Analysis",
       "quartile": "Q2",
-      "count": 18,
+      "count": 8,
       "clusters": [
         "compol"
       ]
@@ -176,7 +176,7 @@
     {
       "title": "Political Science Research and Methods",
       "quartile": "Q4",
-      "count": 33,
+      "count": 19,
       "clusters": [
         "compol"
       ]
@@ -184,7 +184,7 @@
     {
       "title": "Journal of Experimental Political Science",
       "quartile": "Q4",
-      "count": 13,
+      "count": 4,
       "clusters": [
         "compol"
       ]
@@ -192,7 +192,7 @@
     {
       "title": "Research & Politics",
       "quartile": "Q3",
-      "count": 19,
+      "count": 0,
       "clusters": [
         "compol"
       ]
@@ -200,7 +200,7 @@
     {
       "title": "Journal of Computational Social Science",
       "quartile": "Q2",
-      "count": 31,
+      "count": 16,
       "clusters": [
         "compol",
         "compcomm"
@@ -209,7 +209,7 @@
     {
       "title": "Social Science Computer Review",
       "quartile": "Q2",
-      "count": 39,
+      "count": 10,
       "clusters": [
         "compol",
         "compcomm"
@@ -218,7 +218,7 @@
     {
       "title": "Big Data & Society",
       "quartile": "Q1",
-      "count": 45,
+      "count": 21,
       "clusters": [
         "compol",
         "compcomm"
@@ -227,7 +227,7 @@
     {
       "title": "Policy & Internet",
       "quartile": "Q3",
-      "count": 29,
+      "count": 7,
       "clusters": [
         "compol"
       ]
@@ -235,7 +235,7 @@
     {
       "title": "Government Information Quarterly",
       "quartile": "Q1",
-      "count": 37,
+      "count": 7,
       "clusters": [
         "compol"
       ]
@@ -243,7 +243,7 @@
     {
       "title": "New Media & Society",
       "quartile": "Q3",
-      "count": 45,
+      "count": 20,
       "clusters": [
         "compcomm",
         "polcomm"
@@ -252,7 +252,7 @@
     {
       "title": "Journal of Computer-Mediated Communication",
       "quartile": "Q1",
-      "count": 18,
+      "count": 2,
       "clusters": [
         "compcomm"
       ]
@@ -260,7 +260,7 @@
     {
       "title": "Information, Communication & Society",
       "quartile": "Q4",
-      "count": 45,
+      "count": 25,
       "clusters": [
         "compcomm",
         "polcomm"
@@ -269,7 +269,7 @@
     {
       "title": "Social Media + Society",
       "quartile": "Q2",
-      "count": 45,
+      "count": 0,
       "clusters": [
         "compcomm",
         "polcomm"
@@ -278,7 +278,7 @@
     {
       "title": "The Information Society",
       "quartile": "Q3",
-      "count": 10,
+      "count": 1,
       "clusters": [
         "compcomm"
       ]
@@ -286,7 +286,7 @@
     {
       "title": "Internet Research",
       "quartile": "Q2",
-      "count": 45,
+      "count": 19,
       "clusters": [
         "compcomm"
       ]
@@ -294,7 +294,7 @@
     {
       "title": "Telematics and Informatics",
       "quartile": "Q1",
-      "count": 45,
+      "count": 14,
       "clusters": [
         "compcomm"
       ]
@@ -302,7 +302,7 @@
     {
       "title": "Political Psychology",
       "quartile": "Q2",
-      "count": 45,
+      "count": 26,
       "clusters": [
         "psy",
         "gensci"
@@ -311,7 +311,7 @@
     {
       "title": "Journal of Social and Political Psychology",
       "quartile": "Q4",
-      "count": 17,
+      "count": 4,
       "clusters": [
         "psy"
       ]
@@ -319,7 +319,7 @@
     {
       "title": "Political Behavior",
       "quartile": "Q1",
-      "count": 45,
+      "count": 26,
       "clusters": [
         "psy",
         "gensci"
@@ -328,7 +328,7 @@
     {
       "title": "Public Opinion Quarterly",
       "quartile": "Q1",
-      "count": 32,
+      "count": 9,
       "clusters": [
         "psy",
         "polcomm"
@@ -346,7 +346,7 @@
     {
       "title": "Journal of Elections, Public Opinion and Parties",
       "quartile": "Q4",
-      "count": 45,
+      "count": 8,
       "clusters": [
         "psy",
         "polcomm"
@@ -355,7 +355,7 @@
     {
       "title": "Electoral Studies",
       "quartile": "Q3",
-      "count": 45,
+      "count": 23,
       "clusters": [
         "psy",
         "gensci"
@@ -364,7 +364,7 @@
     {
       "title": "Political Studies",
       "quartile": "Q3",
-      "count": 45,
+      "count": 14,
       "clusters": [
         "gensci",
         "psy"
@@ -373,7 +373,7 @@
     {
       "title": "Political Research Quarterly",
       "quartile": "Q3",
-      "count": 45,
+      "count": 8,
       "clusters": [
         "gensci"
       ]
@@ -381,7 +381,7 @@
     {
       "title": "Journal of Political Ideologies",
       "quartile": "Q3",
-      "count": 24,
+      "count": 8,
       "clusters": [
         "psy"
       ]
@@ -389,7 +389,7 @@
     {
       "title": "American Political Science Review",
       "quartile": "Q1",
-      "count": 45,
+      "count": 22,
       "clusters": [
         "gensci"
       ]
@@ -397,7 +397,7 @@
     {
       "title": "American Journal of Political Science",
       "quartile": "Q1",
-      "count": 32,
+      "count": 9,
       "clusters": [
         "gensci"
       ]
@@ -405,7 +405,7 @@
     {
       "title": "The Journal of Politics",
       "quartile": "Q2",
-      "count": 45,
+      "count": 12,
       "clusters": [
         "gensci"
       ]
@@ -413,7 +413,7 @@
     {
       "title": "Comparative Political Studies",
       "quartile": "Q1",
-      "count": 38,
+      "count": 12,
       "clusters": [
         "gensci"
       ]
@@ -421,7 +421,7 @@
     {
       "title": "British Journal of Political Science",
       "quartile": "Q2",
-      "count": 0,
+      "count": 6,
       "clusters": [
         "gensci"
       ]
@@ -429,7 +429,7 @@
     {
       "title": "Perspectives on Politics",
       "quartile": "Q4",
-      "count": 45,
+      "count": 52,
       "clusters": [
         "gensci"
       ]
@@ -437,7 +437,7 @@
     {
       "title": "Comparative Politics",
       "quartile": "Q4",
-      "count": 7,
+      "count": 0,
       "clusters": [
         "gensci"
       ]
@@ -445,7 +445,7 @@
     {
       "title": "World Politics",
       "quartile": "Q2",
-      "count": 16,
+      "count": 0,
       "clusters": [
         "gensci"
       ]
@@ -453,7 +453,7 @@
     {
       "title": "International Organization",
       "quartile": "Q2",
-      "count": 6,
+      "count": 8,
       "clusters": [
         "gensci"
       ]
@@ -461,7 +461,7 @@
     {
       "title": "International Studies Quarterly",
       "quartile": "Q2",
-      "count": 45,
+      "count": 0,
       "clusters": [
         "gensci"
       ]
@@ -469,7 +469,7 @@
     {
       "title": "European Journal of International Relations",
       "quartile": "Q3",
-      "count": 18,
+      "count": 3,
       "clusters": [
         "gensci"
       ]
@@ -477,7 +477,7 @@
     {
       "title": "Party Politics",
       "quartile": "Q4",
-      "count": 45,
+      "count": 16,
       "clusters": [
         "gensci"
       ]
@@ -485,7 +485,7 @@
     {
       "title": "Government and Opposition",
       "quartile": "Q3",
-      "count": 0,
+      "count": 6,
       "clusters": [
         "gensci"
       ]
@@ -493,7 +493,7 @@
     {
       "title": "West European Politics",
       "quartile": "Q1",
-      "count": 45,
+      "count": 16,
       "clusters": [
         "gensci"
       ]
@@ -501,7 +501,7 @@
     {
       "title": "Democratization",
       "quartile": "Q3",
-      "count": 45,
+      "count": 23,
       "clusters": [
         "gensci"
       ]
@@ -509,7 +509,7 @@
     {
       "title": "Political Geography",
       "quartile": "Q2",
-      "count": 45,
+      "count": 12,
       "clusters": [
         "gensci"
       ]
@@ -517,7 +517,7 @@
     {
       "title": "PS: Political Science & Politics",
       "quartile": "Q4",
-      "count": 45,
+      "count": 32,
       "clusters": [
         "gensci"
       ]
@@ -533,7 +533,7 @@
     {
       "title": "Journal of Conflict Resolution",
       "quartile": "Q4",
-      "count": 33,
+      "count": 8,
       "clusters": [
         "gensci"
       ]
@@ -541,7 +541,7 @@
     {
       "title": "Political Studies Review",
       "quartile": "Q4",
-      "count": 38,
+      "count": 13,
       "clusters": [
         "gensci"
       ]
@@ -549,7 +549,7 @@
     {
       "title": "Computational Communication Research",
       "quartile": "Q4",
-      "count": 30,
+      "count": 2,
       "clusters": [
         "compcomm"
       ]
@@ -557,7 +557,7 @@
     {
       "title": "Journal of Social Computing",
       "quartile": "Q4",
-      "count": 11,
+      "count": 0,
       "clusters": [
         "compol",
         "compcomm"
